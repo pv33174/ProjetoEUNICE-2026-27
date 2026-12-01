@@ -493,69 +493,144 @@ header {
 
 /* ===== Footer ===== */
 footer { 
-  background: #28292e; 
+  background: #313131; 
   color: #fff; 
-  padding: 64px 0 32px; 
+  padding: 64px 0 48px;
 }
 
-.foot-cols { 
-  display: flex; 
-  gap: 48px; 
-  padding-bottom: 40px; 
-  border-bottom: 1px solid #4b5563; 
+.footer-cols { 
+  max-width: 896px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 80px; /* gap entre colunas */
 }
 
-.foot-cols > div { 
-  flex: 1; 
+/* Desktop: duas colunas lado a lado */
+/*Ecrãs com 768px ou +, as colunas ficam em linha (row), centradas e com 216px entre elas. Abaixo disso continuam empilhadas.*/
+@media (min-width: 768px) {
+  .footer-cols {
+    flex-direction: row;
+    justify-content: center;
+    column-gap: 192px;
+  }
 }
 
-.foot-cols img.logo { 
-  height: 36px; 
-  margin-bottom: 24px; 
+/* Coluna esquerda */
+.footer-left {
+  max-width: 448px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-footer h2 { 
-  font-size: 14px; 
-  text-transform: uppercase; 
-  margin-bottom: 24px; 
+.footer-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  min-height: 36px;
 }
 
-footer p, footer li { 
-  color: #9ca3af; 
-  font-size: 14px; 
-  line-height: 1.6; 
-  margin-bottom: 12px; 
+.logo-eunice {
+  height: 34px; 
+  width: auto; 
+  display: block; 
 }
 
-footer a { 
-  color: #60a5fa; 
+.logo-eu { 
+  height: 32px; 
+  width: auto; 
+  display: block; 
+}
+
+.disclaimer {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: #9ca3af;
+}
+
+.footer-right {
+  flex-shrink: 0; /* impede que esta coluna encolha quando falta espaço */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .social-icons { 
   display: flex; 
-  gap: 16px; 
-  margin-top: 20px; 
+  gap: 8px; 
+  padding-top: 4px; 
 }
 
 .social-icons a { 
   width: 44px; 
   height: 44px; 
   border-radius: 50%; 
-  background: #3a3b41; 
-  display: flex; 
-  justify-content: center; 
-  align-items: center; 
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.2s, transform 0.2s;
 }
 
-.social-icons img { 
-  width: 20px; 
+.social-icons img {
+  width: 20px;
+  height: auto; /* mantém as proporções do ícone, substitui o object-fit */
 }
 
-.copy { 
-  padding-top: 32px; 
-  font-size: 12px; 
-  color: #9ca3af; 
+.contacts {
+  margin: 0;
+  font-size: 14px;
+  color: #d1d5db;
 }
+
+.contacts div {
+  margin-bottom: 12px;
+}
+
+.contacts dt {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9ca3af;
+}
+
+.contacts dd {
+  margin: 0; /* o navegador põe 40px à esquerda por defeito */
+}
+
+.contacts .email {
+  color: #fff;
+  transition: color 0.2s;
+}
+
+.contacts .email:hover {
+  color: #60a5fa;
+}
+
+.contacts .address {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ===== Mobile ===== */
 @media (max-width: 768px) {
@@ -599,6 +674,5 @@ footer a {
 
   .post.side { display: none; }
   .page-banner h1 { font-size: 30px; }
-
   
 }
