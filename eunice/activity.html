@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Details of an EUNICE activity.">
+    <meta name="author" content="Col">
+    <title>Activity | EUNICE</title>
+    <link rel="icon" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <div class="topo-interior">
+            <div class="marca">
+                <a class="logo" href="index.html" aria-label="EUNICE European University - Back to Home">
+                    <img src="assets/eunice-logo-negative.png" alt="EUNICE European University">
+                </a>
+                <span class="divisor" aria-hidden="true"></span>
+                <span class="periodo">2023-2027</span>
+            </div>
+            <div class="topo-direita">
+            <nav>
+                <a href="index.html">Home</a>
+                <a class="ativo" href="activities.html">Activities</a>
+                <a href="about.html">About</a>
+            </nav>
+            <div id="pesquisa-desktop" class="pesquisa"></div>
+            </div>
+            <button id="hamburguer" class="hamburguer" type="button" aria-label="Toggle mobile menu">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+        <div id="menu-movel" class="menu-movel">
+        <div id="pesquisa-movel" class="pesquisa movel"></div>
+        <a href="index.html">Home</a>
+        <a class="ativo" href="activities.html">Activities</a>
+        <a href="about.html">About</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="detalhe">
+            <div class="interior">
+                <header class="detalhe-cabecalho">
+                    <nav class="detalhe-migalhas" aria-label="Breadcrumb"><a href="activities.html">Activities</a><span class="sep">/</span><span id="migalha" class="atual"></span></nav>
+                    <h1 id="titulo"></h1>
+                    <div id="meta" class="detalhe-meta"></div>
+                </header>
+                <section class="detalhe-grelha">
+                    <div id="galeria" class="galeria"></div>
+                    <aside id="intro"></aside>
+                </section>
+                <section class="mais-atividades">
+                    <div class="mais-cabecalho">
+                        <h2>More activities</h2>
+                        <a href="activities.html">View all activities</a>
+                    </div>
+                    <div id="relacionadas" class="relacionadas"></div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer" class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div class="rodape-col c1">
+                    <a class="rodape-logo" href="index.html" aria-label="Back to Homepage"><img src="assets/eunice-logo-white.png" alt="EUNICE European University"></a>
+                    <p>The content of this website represents the views of the authors only and is their sole responsibility. The European Commission and the Agency do not accept any responsibility for use that may be made of the information it contains.</p>
+                </div>
+                <div class="rodape-col c2">
+                    <h2>Follow EUNICE</h2>
+                    <div class="rodape-seguir">
+                        <p>Discover the people, activities, and shared experiences that shape the EUNICE community.</p>
+                        <div class="rodape-redes">
+                            <a href="https://www.facebook.com/euniceuniversity/reels/" target="_blank" rel="noopener noreferrer" aria-label="Follow EUNICE on Facebook"><img src="assets/1bd27.svg" alt="Facebook"></a>
+                            <a href="https://www.youtube.com/@euniceuniversity" target="_blank" rel="noopener noreferrer" aria-label="Follow EUNICE on YouTube"><img src="assets/2d2a8.svg" alt="YouTube"></a>
+                            <a href="https://www.linkedin.com/company/eunice-european-university/" target="_blank" rel="noopener noreferrer" aria-label="Follow EUNICE on LinkedIn"><img src="assets/5a72d.svg" alt="LinkedIn"></a>
+                            <a href="https://www.instagram.com/eunice_uni_/" target="_blank" rel="noopener noreferrer" aria-label="Follow EUNICE on Instagram"><img src="assets/a22d2.svg" alt="Instagram"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="rodape-col c3">
+                    <h2>Contact</h2>
+                    <ul>
+                        <li><a class="site" href="https://eunice-university.eu" target="_blank" rel="noopener noreferrer"><span>Website EUNICE</span><svg viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a></li>
+                        <li><small>General Inquiries</small><a class="email" href="mailto:info@eunice-university.eu">info@eunice-university.eu</a></li>
+                        <li><small>Alliance Secretariat</small><p>Brussels Coordinating Office, Belgium</p></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fim"><span>© 2026 EUNICE. </span><span>LEGAL NOTICE / PRIVACY POLICY</span></div>
+        </div>
+    </footer>
+</body>
+</html>
