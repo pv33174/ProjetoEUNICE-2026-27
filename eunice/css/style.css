@@ -121,115 +121,107 @@ header {
   }
 
 /* ===== Hero ===== */
-.hero {
-   background: #eaeaea; 
-   min-height: 620px; 
-   display: flex; 
-   align-items: center; 
-   padding: 64px 0; 
-   overflow: hidden; 
-  }
+.scroll-section {
+  height: 500vh; /* (!) AVALIAR vh quanto maior, mais lenta a animação */
+  position: relative;
+}
 
-.hero .container {
-   display: flex; 
-   align-items: center; 
-   gap: 48px; 
-  }
+.stage {
+  position: sticky; /*explicar o sticky */
+  top: 0;
+  height: 100vh;
+  overflow: hidden; /*explicar o overflow */
+  background: #f9fafb;
+  display: flex;
+  align-items: center;
+}
 
+/* Texto */
 .hero-text {
-   flex: 7; 
-  }
+  position: relative; /* necessário para o "top" funcionar na animação ???*/
+  max-width: 560px;
+  margin-left: 11vw; /* (!) AVALIAR vw*/
+}
 
-.hero h1 {
-   font-size: 64px; 
-   line-height: 1.1; 
-   margin-bottom: 24px; 
-  }
+.hero-text h1 {
+  font-size: clamp(36px, 5vw, 64px); /*(!)AVALIAR ISTO  e vw*/
+  line-height: 1.1; /*line height*/
+  margin-bottom: 24px;
+}
 
-.hero p {
-   font-size: 22px; 
-   line-height: 1.6; 
-   color: #374151; 
-   margin-bottom: 32px;
-   max-width: 640px; 
+.hero-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #374151;
+  margin-bottom: 32px;
 }
 
 .btn {
-   display: inline-block; 
-   background: #28292e; 
-   color: #fff; 
-   padding: 16px 32px; 
-   border-radius: 12px; 
-   font-weight: 600; 
-   transition: background 0.2s; 
-  }
+  display: inline-block;
+  background: #28292e;
+  color: #fff;
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-weight: 600;
+}
 
 .btn:hover {
    background: #000; 
   }
 
-.hero-img {
-   flex: 5; 
-   position: relative; 
-   display: flex; 
-   justify-content: center; 
-  }
 
-.hero-img img 
-{
-   width: 300px; 
+/* Símbolo*/
+.hero-logo { 
+  position: absolute;
+  max-width: none; /* senão o "img { max-width: 100% }" impede-o de crescer */
+  transform-origin: 63% 46%; /* ponto à volta do qual roda */
 }
 
-.hero-img .ghost 
-{
-   position: absolute; 
-   top: 0; 
-   left: 50%; 
-   margin-left: -170px; 
+/* Barra */
+.bar {
+  position: absolute;
+  top: 35vh;
+  height: 30vh;
+  border-radius: 999px;
 }
-
-.ghost1 { transform: rotate(35deg); opacity: 0.4; }
-.ghost2 { transform: rotate(15deg); opacity: 0.7; }
 
 /* ===== Estatísticas ===== */
-.stats 
-{ 
-  background: #f8f9fa; 
-  border-top: 1px solid #e5e7eb; 
-  border-bottom: 1px solid #e5e7eb; 
-  padding: 56px 0; 
+.stats {
+  padding: 48px 0; 
+  background: #f9fafb;
 }
-.stats .container {
-   display: flex; 
-   text-align: center; 
-  }
+
+.stats-grid {
+  display: flex;
+}
 
 .stat {
-   flex: 1; 
-   padding: 0 16px; 
-   border-left: 1px solid #e5e7eb; 
-  }
-
-.stat:first-child { border-left: 0; }
-
-.stat strong { 
-  display: block; 
-  font-size: 56px; 
-  color: #2563eb; 
+  flex: 1;
+  text-align: center;
+  padding: 24px;
+  border-left: 1px solid #e5e7eb;
 }
 
-.stat span {
-   display: block; 
-   font-size: 20px; 
-   font-weight: 600; 
-   text-transform: uppercase; 
-   margin-top: 8px; 
-  }
-  
-.stat p { 
-  color: #6b7280; 
-  font-size: 14px; 
-  margin-top: 4px; 
+.stat:first-child {
+  border-left: none;
+}
+
+.stat-number {
+  font-size: 56px;
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 16px;
+}
+
+.stat-title {
+  font-size: 20px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.stat-desc {
+  font-size: 14px;
+  color: #6b7280;
 }
 
 /* ===== Testemunhos ===== */
@@ -533,67 +525,142 @@ header {
 footer { 
   background: #313131; 
   color: #fff; 
-  padding: 64px 0 32px; 
+  padding: 64px 0 48px;
 }
 
-.foot-cols { 
-  display: flex; 
-  gap: 48px; 
-  padding-bottom: 40px; 
-  border-bottom: 1px solid #4b5563; 
+.footer-cols { 
+  max-width: 896px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 80px; /* gap entre colunas */
 }
 
-.foot-cols > div { 
-  flex: 1; 
+/* Desktop: duas colunas lado a lado */
+/*Ecrãs com 768px ou +, as colunas ficam em linha (row), centradas e com 216px entre elas. Abaixo disso continuam empilhadas.*/
+@media (min-width: 768px) {
+  .footer-cols {
+    flex-direction: row;
+    justify-content: center;
+    column-gap: 192px;
+  }
 }
 
-.foot-cols img.logo { 
-  height: 36px; 
-  margin-bottom: 24px; 
+/* Coluna esquerda */
+.footer-left {
+  max-width: 448px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-footer h2 { 
-  font-size: 14px; 
-  text-transform: uppercase; 
-  margin-bottom: 24px; 
+.footer-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  min-height: 36px;
 }
 
-footer p, footer li { 
-  color: #9ca3af; 
-  font-size: 14px; 
-  line-height: 1.6; 
-  margin-bottom: 12px; 
+.logo-eunice {
+  height: 34px; 
+  width: auto; 
+  display: block; 
 }
 
-footer a { 
-  color: #60a5fa; 
+.logo-eu { 
+  height: 32px; 
+  width: auto; 
+  display: block; 
+}
+
+.disclaimer {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: #9ca3af;
+}
+
+.footer-right {
+  flex-shrink: 0; /* impede que esta coluna encolha quando falta espaço */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .social-icons { 
   display: flex; 
-  gap: 16px; 
-  margin-top: 20px; 
+  gap: 8px; 
+  padding-top: 4px; 
 }
 
 .social-icons a { 
   width: 44px; 
   height: 44px; 
   border-radius: 50%; 
-  background: #3a3b41; 
-  display: flex; 
-  justify-content: center; 
-  align-items: center; 
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.2s, transform 0.2s;
 }
 
-.social-icons img { 
-  width: 20px; 
+.social-icons img {
+  width: 20px;
+  height: auto; /* mantém as proporções do ícone, substitui o object-fit */
 }
 
-.copy { 
-  padding-top: 32px; 
-  font-size: 12px; 
-  color: #9ca3af; 
+.contacts {
+  margin: 0;
+  font-size: 14px;
+  color: #d1d5db;
 }
+
+.contacts div {
+  margin-bottom: 12px;
+}
+
+.contacts dt {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9ca3af;
+}
+
+.contacts dd {
+  margin: 0; /* o navegador põe 40px à esquerda por defeito */
+}
+
+.contacts .email {
+  color: #fff;
+  transition: color 0.2s;
+}
+
+.contacts .email:hover {
+  color: #60a5fa;
+}
+
+.contacts .address {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ===== Mobile ===== */
 @media (max-width: 768px) {
@@ -619,16 +686,29 @@ footer a {
     padding: 12px 0; 
   }
 
-  .hero .container, .stats .container, .about-main, .foot-cols { flex-direction: column; }
-  .hero h1 { font-size: 40px; }
-
-  .stat { 
-    border-left: 0; 
-    border-top: 1px solid #e5e7eb; 
-    padding: 24px 0; 
+    .hero-container {
+    align-items: flex-start;
+    padding-top: 12vh;
   }
 
-  .stat:first-child { border-top: 0; }
+  .stats-grid {
+    flex-direction: column;
+  }
+
+  .stat {
+    border-left: none;
+    border-top: 1px solid #e5e7eb;
+    padding: 16px;
+  }
+
+  .stat:first-child {
+    border-top: none;
+  }
+
+  .stat-number {
+    font-size: 40px;
+    margin-bottom: 8px;
+  }
 
   .t-card { 
     flex-direction: column; 
@@ -637,6 +717,115 @@ footer a {
 
   .post.side { display: none; }
   .page-banner h1 { font-size: 30px; }
-
   
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Versão animada ===== */
+/* só se o navegador suportar e a pessoa não pedir menos movimento */
+@media (prefers-reduced-motion: no-preference) {
+  /* A secção define a "linha do tempo": o scroll dentro dela */
+  .scroll-section {
+    height: 500vh; /* quanto maior, mais lenta a animação */
+    view-timeline: --sec block; /* o scroll desta secção passa a ser o "relógio" */
+  }
+  
+  .stage {
+    position: sticky; /* fica parado no ecrã enquanto fazes scroll */
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: #f9fafb;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Todos os elementos animados andam com o scroll */
+  .hero-text, .hero-logo, .bar, .stats {
+    animation-duration: 1ms; /* o Firefox precisa de um valor diferente de 0 */
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-timeline: --sec;
+  }
+
+  .hero-text {
+    position: relative;
+    max-width: 560px;
+    margin-left: 11vw; /* novo: afasta o texto da esquerda do ecrã */
+    animation-name: texto-sai;
+    animation-range: contain 0% contain 15%;
+  }
+
+  @keyframes texto-sai {
+    from { top: 0;      opacity: 1; }
+    to   { top: -200px; opacity: 0; }
+  }
+
+  /* 2) Símbolo: cresce, roda e depois desaparece */
+  .hero-logo {
+    position: absolute;
+    max-width: none;
+    transform-origin: 63% 46%; /* roda à volta da peça do meio */
+    animation-name: logo-cresce, logo-some;
+    animation-range: contain 0% contain 55%, contain 50% contain 60%;
+  }
+
+  @keyframes logo-cresce {
+    from { width: 300px;  left: 66vw;                top: 25vh;                rotate: 0deg; }
+    to   { width: 3000px; left: calc(50vw - 1890px); top: calc(50vh - 1560px); rotate: 45deg; }
+  }
+
+  @keyframes logo-some {
+    from { opacity: 1; }
+    to   { opacity: 0; }
+  }
+
+  /* 3) Barra: aparece onde ficou a peça, estica para a esquerda e fica cinzenta */
+  .bar {
+    position: absolute;
+    top: 35vh;
+    height: 30vh;
+    border-radius: 999px;
+    animation-name: barra-estica, barra-opacidade;
+    animation-range: contain 50% contain 85%, contain 0% contain 100%;
+  }
+
+  @keyframes barra-estica {
+    from { left: 47vw; width: 60vw;  background-color: rgb(25, 23, 26); }
+    to   { left: -5vw; width: 110vw; background-color: rgb(142, 142, 142); }
+  }
+
+  @keyframes barra-opacidade {
+    0%, 50%   { opacity: 0; }
+    60%, 85%  { opacity: 1; }
+    95%, 100% { opacity: 0; }
+  }
+
+  /* 4) Estatísticas: aparecem no fim */
+  .stats {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    pointer-events: none; /* para não tapar o botão do hero */
+    animation-name: stats-surgem;
+    animation-range: contain 0% contain 100%;
+  }
+
+  @keyframes stats-surgem {
+    0%, 85%   { opacity: 0; }
+    95%, 100% { opacity: 1; }
+  }
 }
