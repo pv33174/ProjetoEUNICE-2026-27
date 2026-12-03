@@ -745,6 +745,78 @@ footer {
 }
 
 /* ---------- Activities ---------- */
+/* ---------- Página ---------- */
+.pagina-clara {
+  background-color: #f3f1ed;
+}
+
+/* ---------- Faixa do título ---------- */
+.faixa {
+  background-color: #555555;
+  color: #ffffff;
+  padding: 48px 32px;
+}
+
+.faixa.grande {
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+}
+
+.faixa-interior {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.migalhas {
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.migalhas a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+}
+
+.migalhas a:hover {
+  color: #ffffff;
+}
+
+.migalhas .sep {
+  margin: 0 8px;
+}
+
+.migalhas .atual {
+  color: #ffffff;
+}
+
+.faixa h1 {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+/* ---------- Pesquisa (cabeçalho) ---------- */
+.pesquisa input {
+  width: 320px;
+  padding: 12px 16px 12px 40px;
+  font-family: inherit;
+  font-size: 15px;
+  color: #ffffff;
+  background-color: transparent;
+  border: 1px solid #4b4d54;
+  border-radius: 8px;
+}
+
+.pesquisa input::placeholder {
+  color: #9ca3af;
+}
+
+
 .atividades-corpo { 
   flex: 1; 
   width: 100%; 
@@ -772,6 +844,8 @@ footer {
   border: 1px solid #d6d2ca; 
   border-radius: 9999px; 
   transition: all 0.2s; 
+  cursor: pointer;
+  transition: all 0.2s;
 }
 
 .pilulas button:hover { 
@@ -788,9 +862,9 @@ footer {
   align-items: center; 
   gap: 12px; 
   min-height: 44px; 
-  margin-bottom: 24px; 
+  margin-bottom: 28px; 
   padding-bottom: 16px; 
-  font-size: 14px; 
+  font-size: 18px; 
   color: #55534f; 
   border-bottom: 1px solid #cbc8c1; 
 }
@@ -809,23 +883,26 @@ footer {
   background: none; 
   border: none; 
   border-bottom: 1px solid currentColor; 
+  cursor: pointer;
 }
 .lista-atividades { 
   display: flex; 
   flex-wrap: wrap; 
-  gap: 24px; 
+  gap: 30px 24px; 
 }
 
 .cartao-atividade { 
   flex: 0 0 calc(50% - 12px); 
   min-width: 0; 
   display: block; 
-  height: 240px; 
+  height: 300px; 
   overflow: hidden; 
   border-radius: 16px; 
   background-color: #ffffff; 
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); 
   transition: all 0.3s; 
+  text-decoration: none;
+  color: inherit;
 }
 
 .cartao-atividade:hover { 
@@ -843,15 +920,15 @@ footer {
   position: relative; 
   z-index: 10; 
   min-width: 0; 
-  padding: 20px 20px 0 20px; 
+  padding: 24px 24px 0 24px; 
   background-color: #ffffff; 
 }
 
 .cartao-atividade h3 { 
   margin: 0; 
-  font-size: 20px; 
+  font-size: 26px; 
   font-weight: 700; 
-  line-height: 1.25; 
+  line-height: 1.2; 
   letter-spacing: -0.025em; 
   color: #1e1e1e; 
   display: -webkit-box; 
@@ -860,9 +937,9 @@ footer {
   overflow: hidden; 
 }
 .cartao-atividade p { 
-  margin: 8px 0 0 0; 
-  font-size: 12px; 
-  line-height: 1.625; 
+  margin: 16px 0 0 0; 
+  font-size: 15px; 
+  line-height: 1.6; 
   color: #6b7280; 
   display: -webkit-box; 
   -webkit-line-clamp: 3; 
@@ -874,14 +951,14 @@ footer {
   display: flex; 
   align-items: center; 
   gap: 6px; 
-  margin-top: 8px; 
-  font-size: 12px; 
+  margin-top: 10px; 
+  font-size: 14px; 
   color: #6b7280; 
 }
 
 .cartao-atividade .tag svg { 
-  width: 12px; 
-  height: 12px; 
+  width: 14px; 
+  height: 14px; 
   fill: none; 
   stroke: currentColor; 
   stroke-width: 2; 
@@ -891,8 +968,8 @@ footer {
 
 .cartao-atividade strong { 
   display: block; 
-  margin-top: 8px; 
-  font-size: 12px; 
+  margin-top: 10px; 
+  font-size: 15px; 
   font-weight: 700; 
   line-height: 1.25; 
   color: #1e1e1e; 
@@ -922,7 +999,8 @@ footer {
   display: flex; 
   flex-direction: column; 
   align-items: center; 
-  justify-content: center; 
+  justify-content: center;
+  width: 100%; 
   min-height: 320px; 
   text-align: center; 
   border: 1px dashed #9ca3af; 
@@ -968,7 +1046,8 @@ footer {
 .roda .rotacao { 
   transform-origin: 0 0; 
 }
-.roda.a-rodar .rotacao, .roda.a-rodar text { 
+.roda.a-rodar .rotacao, 
+.roda.a-rodar text { 
   transition: transform 90ms linear; 
 }
 
@@ -1009,7 +1088,15 @@ footer {
       padding-right: 256px; 
     }
 }
-
+/* ---------- Telemóvel ---------- */
+@media (max-width: 800px) {
+  .cartao-atividade {
+    flex: 0 0 100%;
+  }
+  .faixa h1 {
+    font-size: 40px;
+  }
+}
 
 /* ---------- Detalhe de atividade (fonte Inter) ---------- */
 .detalhe { 
