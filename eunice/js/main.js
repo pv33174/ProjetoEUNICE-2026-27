@@ -374,6 +374,7 @@ var textoSummerSchool = ["In July 2026, the Université Polytechnique Hauts-de-F
 function iniciarMenu() {
     var botao = document.getElementById("hamburguer");
     var menu = document.getElementById("menu-movel");
+    if (!botao || !menu) { return; }
     botao.addEventListener("click", function () {
         menu.classList.toggle("aberto");
     });
@@ -740,6 +741,8 @@ function criarPesquisa(caixa) {
     caixa.innerHTML = '<form class="pesquisa-form" role="search"><div class="campo"><span><img src="assets/9c199.svg" alt=""></span>' +
         '<input type="search" placeholder="Search activities..." aria-label="Search pages and activities"></div>' +
         '<div class="pesquisa-resultados" role="listbox" aria-label="Search results" hidden></div></form>';
+    if (!caixa) { return; }
+    caixa.innerHTML = '<form class="pesquisa-form" role="search">...'
     var form = caixa.querySelector("form");
     var campo = caixa.querySelector("input");
     var painel = caixa.querySelector(".pesquisa-resultados");
