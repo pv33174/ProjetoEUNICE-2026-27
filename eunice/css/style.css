@@ -289,6 +289,14 @@ header {
   margin-bottom: 56px;
 }
 
+.t-wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
 .arrow { 
   width: 48px; 
   height: 48px; 
@@ -301,8 +309,8 @@ header {
   cursor: pointer; 
 }
 
-.arrow:hover { 
-  background: #f3f4f6; 
+.arrow:hover {
+  background: #f3f4f6;
 }
 
 .t-card { 
@@ -333,210 +341,6 @@ header {
 
 
 .t-card img {
-   width: 112px; 
-   height: 112px; 
-   border-radius: 50%; 
-  }
-
-.stars {
-   color: #fbbf24; 
-   margin-top: 12px; 
-   text-align: center; 
-  }
-
-.t-card blockquote { 
-  font-size: 22px; 
-  font-style: italic; 
-  line-height: 1.6; 
-  margin-bottom: 16px; 
-  color: #1f2937;
-}
-
-.t-card b { 
-  display: block; 
-  font-size: 20px; 
-}
-
-.t-card .role { 
-  color: #2563eb; 
-  font-weight: 500; 
-  color: #000;
-}
-
-.t-card .inst { 
-  color: #6b7280; 
-  font-size: 14px; 
-}
-
-.dots { 
-  display: flex; 
-  justify-content: center; 
-  gap: 10px; 
-  margin-top: 32px; 
-}
-
-.dots button { 
-  width: 10px;
-  height: 10px; 
-  border: 0; 
-  border-radius: 5px; 
-  background: #d1d5db; 
-  cursor: pointer; 
-}
-
-.dots button.on { 
-  width: 32px; 
-  background: #2563eb; 
-}
-
-/* ===== About ===== */
-.about-page { 
-  background: #f4f2ed; 
-}
-
-.page-banner { 
-  background: #575757 ; 
-  color: #fff; 
-  padding: 48px 0; 
-}
-
-.breadcrumb { 
-  font-size: 14px; 
-  text-transform: uppercase; 
-  margin-bottom: 8px; 
-  color: #d1d5db; 
-}
-
-.breadcrumb a { 
-  color: #60a5fa; 
-}
-
-.page-banner h1 { 
-  font-size: 44px; 
-}
-
-.about-main { 
-  display: flex; 
-  gap: 64px; 
-  align-items: flex-start; 
-  padding-top: 96px; 
-  padding-bottom: 96px; 
-}
-
-.about-img { 
-  flex: 5; 
-}
-
-.about-img img { 
-  width: 100%; 
-  aspect-ratio: 4 / 5; 
-  border-radius: 32px; 
-  display: block; 
-}
-
-.about-text { 
-  flex: 7; 
-  max-width: 680px; 
-}
-
-.about-text p { 
-  font-size: 17px; 
-  line-height: 1.75; 
-  color: #55534f; 
-  margin-bottom: 20px; 
-}
-
-.about-text strong { 
-  color: #1e1e1e; 
-}
-
-.acc { 
-  background: #28292e; 
-  color: #fff; 
-  border-radius: 16px; 
-  margin-top: 12px; 
-  overflow: hidden; 
-}
-
-.acc-btn { 
-  width: 100%; 
-  display: flex; 
-  justify-content: space-between; 
-  align-items: center; 
-  background: none; 
-  border: 0; 
-  color: #fff; 
-  font-family: inherit; 
-  font-size: 16px; 
-  font-weight: 500; 
-  text-align: left; 
-  padding: 16px 24px; 
-  cursor: pointer; 
-}
-
-.acc-btn span { 
-  font-size: 24px; 
-}
-
-.acc-body { 
-  display: none; 
-  padding: 20px 24px; 
-  border-top: 1px solid #444; 
-  color: #d1d5db; 
-  line-height: 1.7; 
-}
-
-.acc.open .acc-body { 
-  display: block; 
-}
-
-/* ===== Contact / Social ===== */
-.social { 
-  background: #f4f2ed; 
-  border-top: 1px solid #dedbd4; 
-  padding: 80px 0; 
-  text-align: center; 
-}
-
-.social h2 { 
-  font-size: 30px; 
-}
-
-.nets { 
-  display: flex; 
-  justify-content: center; 
-  gap: 15px; 
-  margin: 32px 0 48px; 
-}
-
-.nets button { 
-  padding: 10px 16px; 
-  border: 0; 
-  border-radius: 8px;
-  background: #e7ebf1; 
-  color: #4b5563; 
-  font-family: inherit; 
-  font-weight: 500; 
-  cursor: pointer;
-}
-
-.arrow:hover {
-  background: #f3f4f6;
-}
-
-.t-card {
-  flex: 1;
-  display: flex;
-  gap: 32px;
-  align-items: center;
-  background: #f9fafb;
-  border: 1px solid #e5e7eb;
-  border-radius: 24px;
-  padding: 48px;
-  text-align: left;
-}
-
-.t-card img {
   width: 112px;
   height: 112px;
   border-radius: 50%;
@@ -548,11 +352,12 @@ header {
   text-align: center;
 }
 
-.t-card blockquote {
-  font-size: 22px;
-  font-style: italic;
-  line-height: 1.6;
-  margin-bottom: 16px;
+.t-card blockquote { 
+  font-size: 22px; 
+  font-style: italic; 
+  line-height: 1.6; 
+  margin-bottom: 16px; 
+  color: #1f2937;
 }
 
 .t-card b {
@@ -560,9 +365,10 @@ header {
   font-size: 20px;
 }
 
-.t-card .role {
-  color: #2563eb;
-  font-weight: 500;
+.t-card .role { 
+  color: #2563eb; 
+  font-weight: 500; 
+  color: #000;
 }
 
 .t-card .inst {
@@ -1073,15 +879,15 @@ footer {
 }
 
 .atividades-corpo .interior {
-  max-width: 1280px;
-  margin: 0 auto;
+  max-width: 1280px; 
+  margin: 0 auto; 
 }
 
-.pilulas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 32px;
+.pilulas { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 8px; 
+  margin-bottom: 32px; 
 }
 
 .pilulas button { 
@@ -1097,8 +903,8 @@ footer {
   transition: all 0.2s;
 }
 
-.pilulas button:hover {
-  border-color: #9ca3af;
+.pilulas button:hover { 
+  border-color: #9ca3af; 
 }
 
 .pilulas button.ativo { 
@@ -1154,18 +960,14 @@ footer {
   color: inherit;
 }
 
-.contagem strong {
-  color: #1e1e1e;
+.cartao-atividade:hover { 
+  transform: translateY(-4px); 
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); 
 }
 
-.contagem button {
-  padding: 0;
-  font-size: 12px;
-  font-weight: 600;
-  color: #2563eb;
-  background: none;
-  border: none;
-  border-bottom: 1px solid currentColor;
+.cartao-atividade .dentro { 
+  display: flex; 
+  height: 100%; 
 }
 
 .cartao-atividade .texto { 
@@ -1228,37 +1030,24 @@ footer {
   color: #1e1e1e; 
 }
 
-.cartao-atividade h3 {
-  margin: 0;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: -0.025em;
-  color: #1e1e1e;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+.cartao-atividade .foto { 
+  flex: 0 0 58%; 
+  height: 100%; 
+  overflow: hidden; 
+  background-color: #e5e7eb; 
+  clip-path: ellipse(100% 105% at 100% 50%); 
 }
 
-.cartao-atividade p {
-  margin: 8px 0 0 0;
-  font-size: 12px;
-  line-height: 1.625;
-  color: #6b7280;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+.cartao-atividade .foto img { 
+  display: block; 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+  transition: transform 0.5s; 
 }
 
-.cartao-atividade .tag {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 8px;
-  font-size: 12px;
-  color: #6b7280;
+.cartao-atividade:hover .foto img { 
+  transform: scale(1.05); 
 }
 
 .sem-resultados { 
@@ -1273,57 +1062,16 @@ footer {
   border-radius: 16px; 
 }
 
-.cartao-atividade strong {
-  display: block;
-  margin-top: 8px;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.25;
-  color: #1e1e1e;
+.sem-resultados p { 
+  margin: 0; 
+  font-size: 20px; 
+  font-weight: 700; 
+  color: #1e1e1e; 
 }
-
-.cartao-atividade .foto {
-  flex: 0 0 58%;
-  height: 100%;
-  overflow: hidden;
-  background-color: #e5e7eb;
-  clip-path: ellipse(100% 105% at 100% 50%);
-}
-
-.cartao-atividade .foto img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.5s;
-}
-
-.cartao-atividade:hover .foto img {
-  transform: scale(1.05);
-}
-
-.sem-resultados {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 320px;
-  text-align: center;
-  border: 1px dashed #9ca3af;
-  border-radius: 16px;
-}
-
-.sem-resultados p {
-  margin: 0;
-  font-size: 20px;
-  font-weight: 700;
-  color: #1e1e1e;
-}
-
-.sem-resultados span {
-  margin-top: 8px;
-  font-size: 14px;
-  color: #6b7280;
+.sem-resultados span { 
+  margin-top: 8px; 
+  font-size: 14px; 
+  color: #6b7280; 
 }
 
 /* Roda de filtros (só em ecrãs grandes; nos pequenos usam-se as pílulas) */
@@ -1351,6 +1099,10 @@ footer {
 .roda text {
   transform-box: view-box;
   transition: transform 500ms ease-in-out;
+}
+
+.roda .rotacao {
+  transform-origin: 0 0;
 }
 .roda.a-rodar .rotacao, 
 .roda.a-rodar text { 
