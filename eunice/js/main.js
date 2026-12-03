@@ -233,6 +233,55 @@ var testemunhos = [
  }
 ];
 
+var atual = 0;
+
+// elementos da página
+var citacao = document.getElementById("t-quote");
+var nome = document.getElementById("t-name");
+var funcao = document.getElementById("t-role");
+var instituicao = document.getElementById("t-inst");
+var caixaPontos = document.getElementById("t-dots");
+
+// criar os pontos
+for (var i = 0; i < testemunhos.length; i++) {
+  var ponto = document.createElement("button");
+  ponto.setAttribute("data-i", i);
+  ponto.onclick = function () {
+    mostrar(Number(this.getAttribute("data-i")));
+  };
+  caixaPontos.appendChild(ponto);
+}
+
+// mostrar um testemunho
+function mostrar(n) {
+  if (n < 0) n = testemunhos.length - 1;
+  if (n >= testemunhos.length) n = 0;
+  atual = n;
+
+  citacao.textContent = '"' + testemunhos[n].citacao + '"';
+  nome.textContent = testemunhos[n].nome;
+  funcao.textContent = testemunhos[n].funcao;
+  instituicao.textContent = testemunhos[n].instituicao;
+
+  // marcar o ponto ativo
+  var pontos = caixaPontos.children;
+  for (var j = 0; j < pontos.length; j++) {
+    pontos[j].className = "";
+  }
+  pontos[n].className = "on";
+}
+
+// setas
+document.getElementById("t-prev").onclick = function () {
+  mostrar(atual - 1);
+};
+document.getElementById("t-next").onclick = function () {
+  mostrar(atual + 1);
+};
+
+// mostrar o primeiro
+mostrar(0);
+
 var publicacoes = {
  "youtube": [
   {
@@ -374,6 +423,7 @@ var textoSummerSchool = ["In July 2026, the Université Polytechnique Hauts-de-F
 function iniciarMenu() {
     var botao = document.getElementById("hamburguer");
     var menu = document.getElementById("menu-movel");
+    if (!botao || !menu) { return; }
     botao.addEventListener("click", function () {
         menu.classList.toggle("aberto");
     });
@@ -737,6 +787,7 @@ function construirPesquisa() {
 }
 
 function criarPesquisa(caixa) {
+    if (!caixa) { return; }
     caixa.innerHTML = '<form class="pesquisa-form" role="search"><div class="campo"><span><img src="assets/9c199.svg" alt=""></span>' +
         '<input type="search" placeholder="Search activities..." aria-label="Search pages and activities"></div>' +
         '<div class="pesquisa-resultados" role="listbox" aria-label="Search results" hidden></div></form>';
