@@ -30,38 +30,41 @@
   </div>
 </header>
 <main>
-  <section class="hero">
-    <div class="container">
+  <section class="scroll-section">
+    <div class="stage">
+      <!-- Texto do hero -->
       <div class="hero-text">
         <h1>EUNICE Activities Portfolio</h1>
         <p>Discover the projects, events, and shared experiences created across the EUNICE alliance between 2023 and 2027 that connected students throughout Europe.</p>
-        <a class="btn" href="#">Discover Activities</a>
+        <a class="btn" href="#activities">Discover Activities</a>
       </div>
-      <div class="hero-img">
-        <img src="assets/311c9.png" alt="EUNICE emblem">
+
+      <!-- Símbolo "e" (posição e tamanho controlados pelo JS) -->
+      <img class="hero-logo" id="heroLogo" src="assets/311c9.png" alt="EUNICE logo">
+
+      <!-- Barra horizontal -->
+      <div class="bar" id="bar"></div>
+
+      <div class="container stats">
+        <div class="stat">
+          <p class="stat-number">10</p>
+          <p class="stat-title">Countries</p>
+          <p class="stat-desc">Schools and campuses within the EUNICE <br> network</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number">25+</p>
+          <p class="stat-title">Activities</p>
+          <p class="stat-desc">Joint workshops, clubs & extracurricular <br> events</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number">1,500+</p>
+          <p class="stat-title">Active Students</p>
+          <p class="stat-desc">Involved across all initiatives and shared <br> activities</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="stats">
-    <div class="container">
-      <div class="stat">
-        <strong>10</strong>
-        <span>Countries</span>
-        <p>Schools and campuses within the EUNICE <br> network</p>
-      </div>
-      <div class="stat">
-        <strong>25+</strong>
-        <span>Activities</span>
-        <p>Joint workshops, clubs & extracurricular <br> events</p>
-      </div>
-      <div class="stat">
-        <strong>1,500+</strong>
-        <span>Active Students</span>
-        <p>Involved across all initiatives and shared <br> activities</p>
-      </div>
-    </div>
-  </section>
 
   <section class="testimonials">
     <div class="container">
