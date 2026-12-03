@@ -693,101 +693,98 @@ footer {
 
 
 /* ===== Versão animada ===== */
-/* só se o navegador suportar e a pessoa não pedir menos movimento */
-@media (prefers-reduced-motion: no-preference) {
-  /* A secção define a "linha do tempo": o scroll dentro dela */
-  .scroll-section {
-    height: 500vh; /* quanto maior, mais lenta a animação */
-    view-timeline: --sec block; /* o scroll desta secção passa a ser o "relógio" */
-  }
+/* A secção define a "linha do tempo": o scroll dentro dela */
+.scroll-section {
+  height: 500vh; /* quanto maior, mais lenta a animação */
+  view-timeline: --sec block; /* o scroll desta secção passa a ser o "relógio" */
+}
   
-  .stage {
-    position: sticky; /* fica parado no ecrã enquanto fazes scroll */
-    top: 0;
-    height: 100vh;
-    overflow: hidden;
-    background: #f9fafb;
-    display: flex;
-    align-items: center;
-  }
+.stage {
+  position: sticky; /* fica parado no ecrã enquanto fazes scroll */
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: #f9fafb;
+  display: flex;
+  align-items: center;
+}
 
-  /* Todos os elementos animados andam com o scroll */
-  .hero-text, .hero-logo, .bar, .stats {
-    animation-duration: 1ms; /* o Firefox precisa de um valor diferente de 0 */
-    animation-timing-function: linear;
-    animation-fill-mode: both;
-    animation-timeline: --sec;
-  }
+/* Todos os elementos animados andam com o scroll */
+.hero-text, .hero-logo, .bar, .stats {
+  animation-duration: 1ms; /* o Firefox precisa de um valor diferente de 0 */
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+  animation-timeline: --sec;
+}
 
-  .hero-text {
-    position: relative;
-    max-width: 560px;
-    margin-left: 11vw; /* novo: afasta o texto da esquerda do ecrã */
-    animation-name: texto-sai;
-    animation-range: contain 0% contain 15%;
-  }
+.hero-text {
+  position: relative;
+  max-width: 560px;
+  margin-left: 11vw; /* novo: afasta o texto da esquerda do ecrã */
+  animation-name: texto-sai;
+  animation-range: contain 0% contain 15%;
+}
 
-  @keyframes texto-sai {
-    from { top: 0;      opacity: 1; }
-    to   { top: -200px; opacity: 0; }
-  }
+@keyframes texto-sai {
+  from { top: 0;      opacity: 1; }
+  to   { top: -200px; opacity: 0; }
+}
 
-  /* 2) Símbolo: cresce, roda e depois desaparece */
-  .hero-logo {
-    position: absolute;
-    max-width: none;
-    transform-origin: 63% 46%; /* roda à volta da peça do meio */
-    animation-name: logo-cresce, logo-some;
-    animation-range: contain 0% contain 55%, contain 50% contain 60%;
-  }
+/* 2) Símbolo: cresce, roda e depois desaparece */
+.hero-logo {
+  position: absolute;
+  max-width: none;
+  transform-origin: 63% 46%; /* roda à volta da peça do meio */
+  animation-name: logo-cresce, logo-some;
+  animation-range: contain 0% contain 55%, contain 50% contain 60%;
+}
 
-  @keyframes logo-cresce {
-    from { width: 300px;  left: 66vw;                top: 25vh;                rotate: 0deg; }
-    to   { width: 3000px; left: calc(50vw - 1890px); top: calc(50vh - 1560px); rotate: 45deg; }
-  }
+@keyframes logo-cresce {
+  from { width: 300px;  left: 66vw;                top: 25vh;                rotate: 0deg; }
+  to   { width: 3000px; left: calc(50vw - 1890px); top: calc(50vh - 1560px); rotate: 45deg; }
+}
 
-  @keyframes logo-some {
-    from { opacity: 1; }
-    to   { opacity: 0; }
-  }
+@keyframes logo-some {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
 
-  /* 3) Barra: aparece onde ficou a peça, estica para a esquerda e fica cinzenta */
-  .bar {
-    position: absolute;
-    top: 35vh;
-    height: 30vh;
-    border-radius: 999px;
-    animation-name: barra-estica, barra-opacidade;
-    animation-range: contain 50% contain 85%, contain 0% contain 100%;
-  }
+/* 3) Barra: aparece onde ficou a peça, estica para a esquerda e fica cinzenta */
+.bar {
+  position: absolute;
+  top: 35vh;
+  height: 30vh;
+  border-radius: 999px;
+  animation-name: barra-estica, barra-opacidade;
+  animation-range: contain 50% contain 85%, contain 0% contain 100%;
+}
 
-  @keyframes barra-estica {
-    from { left: 47vw; width: 60vw;  background-color: rgb(25, 23, 26); }
-    to   { left: -5vw; width: 110vw; background-color: rgb(142, 142, 142); }
-  }
+@keyframes barra-estica {
+  from { left: 47vw; width: 60vw;  background-color: rgb(25, 23, 26); }
+  to   { left: -5vw; width: 110vw; background-color: rgb(142, 142, 142); }
+}
 
-  @keyframes barra-opacidade {
-    0%, 50%   { opacity: 0; }
-    60%, 85%  { opacity: 1; }
-    95%, 100% { opacity: 0; }
-  }
+@keyframes barra-opacidade {
+  0%, 50%   { opacity: 0; }
+  60%, 85%  { opacity: 1; }
+  95%, 100% { opacity: 0; }
+}
 
-  /* 4) Estatísticas: aparecem no fim */
-  .stats {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    pointer-events: none; /* para não tapar o botão do hero */
-    animation-name: stats-surgem;
-    animation-range: contain 0% contain 100%;
-  }
+/* 4) Estatísticas: aparecem no fim */
+.stats {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  pointer-events: none; /* para não tapar o botão do hero */
+  animation-name: stats-surgem;
+  animation-range: contain 0% contain 100%;
+}
 
-  @keyframes stats-surgem {
-    0%, 85%   { opacity: 0; }
-    95%, 100% { opacity: 1; }
-  }
+@keyframes stats-surgem {
+  0%, 85%   { opacity: 0; }
+  95%, 100% { opacity: 1; }
 }
