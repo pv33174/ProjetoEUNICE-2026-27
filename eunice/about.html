@@ -9,16 +9,23 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
-  <div class="container nav">
-    <a href="index.html"><img src="assets/eunice-logo-white.png" alt="EUNICE European University"></a>
-      <span class="brand-years">2023-2027</span>
-    <button id="menu-btn" type="button">&#9776;</button>
-    <ul id="menu">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="#">Activities</a></li>
-      <li><a href="about.html" class="active">About</a></li>
-    </ul>
+<header class="topo">
+  <div class="topo-interior">
+    <div class="marca">
+      <a class="logo" href="index.html" aria-label="EUNICE European University - Back to Home">
+        <img src="assets/eunice-logo-white.png" alt="EUNICE European University">
+      </a>
+      <span class="divisor" aria-hidden="true"></span>
+      <span class="periodo">2023-2027</span>
+    </div>
+    <div class="topo-direita">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="activities.html">Activities</a>
+        <a class="ativo" href="about.html">About</a>
+      </nav>
+      <div id="pesquisa-desktop" class="pesquisa"></div>
+    </div>
   </div>
 </header>
 <main class="about-page">
@@ -58,35 +65,41 @@
     </div>
   </section>
 </main>
-<footer>
-  <div class="container">
-    <div class="foot-cols">
-      <div>
-        <a href="index.html"><img class="logo" src="assets/eunice-logo-white.png" alt="EUNICE"></a>
-        <p>The content of this website represents the views of the authors only and is their sole responsibility. The European Commission and the Agency do not accept any responsibility for use that may be made of the information it contains.</p>
-      </div>
-      <div>
-        <h2>Follow EUNICE</h2>
-        <p>Discover the people, activities, and shared experiences that shape the EUNICE community.</p>
-        <div class="social-icons">
-          <a href="https://www.facebook.com/euniceuniversity/" target="_blank"><img src="assets/1bd27.svg" alt="Facebook"></a>
-          <a href="https://www.youtube.com/@euniceuniversity" target="_blank"><img src="assets/2d2a8.svg" alt="YouTube"></a>
-          <a href="https://www.linkedin.com/company/eunice-european-university/" target="_blank"><img src="assets/5a72d.svg" alt="LinkedIn"></a>
-          <a href="https://www.instagram.com/eunice_uni_/" target="_blank"><img src="assets/a22d2.svg" alt="Instagram"></a>
+  <footer>
+      <div class="container">
+        <div class="footer-cols">
+
+          <!-- Coluna esquerda -->
+          <div class="footer-left">
+            <div class="footer-logos">
+              <img class="logo-eunice" src="assets/eunice-logo-white.png" alt="EUNICE European University's logo">
+              <img class="logo-eu" src="assets/co-funded_by_the_eu_white.png" alt="Co-funded by the European Union's logo">
+            </div>
+            <p class="disclaimer">The content of this website represents the views of the authors only and is their sole responsibility. The European Commission and the Agency do not accept any responsibility for use that may be made of the information it contains.</p>
+          </div>
+
+          <!-- Coluna direita -->
+          <div class="footer-right">
+            <div class="social-icons">
+              <a href="https://www.facebook.com/euniceuniversity/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="assets/1bd27.svg" alt=""></a>
+              <a href="https://www.youtube.com/@euniceuniversity" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="assets/2d2a8.svg" alt=""></a>
+              <a href="https://www.linkedin.com/company/eunice-european-university/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="assets/5a72d.svg" alt=""></a>
+              <a href="https://www.instagram.com/eunice_uni_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/a22d2.svg" alt=""></a>
+            </div>
+            <dl class="contacts">
+              <div>
+                <dt class="label">General Inquiries</dt>
+                <dd><a class="email" href="mailto:eunice@unican.es">eunice@unican.es</a></dd>
+              </div>
+              <div>
+                <dt class="label">Alliance Secretariat</dt>
+                <dd class="address">Brussels Coordinating Office, Belgium</dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </div>
-      <div>
-        <h2>Contact</h2>
-        <ul>
-          <li><a href="https://eunice-university.eu" target="_blank">Website EUNICE</a></li>
-          <li>General Inquiries<br><a href="mailto:info@eunice-university.eu">info@eunice-university.eu</a></li>
-          <li>Alliance Secretariat<br>Brussels Coordinating Office, Belgium</li>
-        </ul>
-      </div>
-    </div>
-    <div class="copy">&copy; 2026 EUNICE. LEGAL NOTICE / PRIVACY POLICY</div>
-  </div>
-</footer>
+  </footer>
 <script src="js/main.js"></script>
 </body>
 </html>
