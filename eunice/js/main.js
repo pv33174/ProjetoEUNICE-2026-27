@@ -910,3 +910,217 @@ window.addEventListener("load", function () {
 window.addEventListener("hashchange", function () {
     if (document.getElementById("relacionadas")) { mostrarDetalhe(); }
 });
+
+
+
+//DADOS DE CARDS PARA A PÁGINA ACTIVITIES
+
+// Dados da Página Activities
+
+var categorias = ["All", "Sports", "Culture", "Celebrations", "Physical Stands", "Games"];
+
+var atividades = [
+    { 
+        id: "international-summer-school", 
+        titulo: "International Summer School", 
+        descricao: "Two weeks of hands-on workshops focused on sustainable energy and design.", 
+        categoria: "Culture", 
+        data: "12–24 July 2026", 
+        local: "Porto", 
+        anfitriao: "University of Porto", 
+        imagem: "assets/atividade-01.jpg", 
+        alt: "Students working together in a workshop" 
+    },
+    
+    { 
+        id: "sunrise-running-club", 
+        titulo: "Sunrise Running Club", 
+        descricao: "Start the day with an easy-paced community run along the river.", 
+        categoria: "Sports", 
+        data: "12–24 July 2026", 
+        local: "Porto", 
+        anfitriao: "EUNICE Sports", 
+        imagem: "assets/atividade-02.jpg", 
+        alt: "Group of runners in a park" 
+    },
+
+    { 
+        id: "stories-in-motion", 
+        titulo: "Stories in Motion", 
+        descricao: "Explore local stories through movement, music, and creative expression.", 
+        categoria: "Culture", 
+        data: "18 June 2026", 
+        local: "Cottbus", 
+        anfitriao: "BTU", 
+        imagem: "assets/atividade-03.jpg", 
+        alt: "Dancers in colourful costumes" 
+    },
+
+    { 
+        id: "neighbourhood-picnic", 
+        titulo: "Neighbourhood Picnic", 
+        descricao: "Bring something to share and spend a relaxed afternoon together.", 
+        categoria: "Celebrations", 
+        data: "30 May 2026", 
+        local: "Poznań", 
+        anfitriao: "PUT", 
+        imagem: "assets/atividade-04.jpg", 
+        alt: "People dancing around a maypole" 
+    },
+
+    { 
+        id: "balance-and-breathe", 
+        titulo: "Balance & Breathe", 
+        descricao: "A friendly outdoor session focused on mobility, balance, and breath.", 
+        categoria: "Physical Stands", 
+        data: "14 May 2026", 
+        local: "Vaasa", 
+        anfitriao: "UVA", 
+        imagem: "assets/atividade-05.jpg", 
+        alt: "Outdoor mobility session" 
+    },
+
+    { 
+        id: "croquet-on-the-lawn", 
+        titulo: "Croquet on the Lawn", 
+        descricao: "Learn the basics, form a team, and enjoy a classic garden game.", 
+        categoria: "Games", 
+        data: "27 April 2026", 
+        local: "Porto", 
+        anfitriao: "University of Porto", 
+        imagem: "assets/atividade-06.jpg",
+        alt: "People playing croquet" 
+    },
+
+    { 
+        id: "community-frisbee", 
+        titulo: "Community Frisbee", 
+        descricao: "A social, no-pressure match open to every level.", 
+        categoria: "Sports", 
+        data: "20 April 2026", 
+        local: "Mons", 
+        anfitriao: "UMONS", 
+        imagem: "assets/atividade-07.jpg", 
+        alt: "Frisbee match" 
+    },
+
+    { 
+        id: "open-air-cinema", 
+        titulo: "Open-Air Cinema",
+        descricao: "Settle in under the evening sky for a shared film night.", 
+        categoria: "Celebrations", 
+        data: "10 April 2026", 
+        local: "Split", 
+        anfitriao: "UNIST", 
+        imagem: "assets/atividade-08.jpg", 
+        alt: "Open-air cinema at night" 
+    },
+
+    { 
+        id: "board-game-night", 
+        titulo: "Board Game Night", 
+        descricao: "Meet new people over classic and modern board games.", 
+        categoria: "Games", 
+        data: "2 April 2026", 
+        local: "Cartagena", 
+        anfitriao: "UPCT", 
+        imagem: "assets/atividade-09.jpg", 
+        alt: "Board games on a table" 
+    },
+
+    { 
+        id: "yoga-in-the-park", 
+        titulo: "Yoga in the Park", 
+        descricao: "Gentle morning yoga for all levels, mats provided.", 
+        categoria: "Physical Stands", 
+        data: "25 March 2026", 
+        local: "Porto", 
+        anfitriao: "EUNICE Sports", 
+        imagem: "assets/atividade-10.jpg", 
+        alt: "Yoga session outdoors" 
+    },
+
+    { 
+        id: "street-food-festival", 
+        titulo: "Street Food Festival", 
+        descricao: "Taste dishes from every EUNICE country in one afternoon.", 
+        categoria: "Celebrations", 
+        data: "15 March 2026", 
+        local: "Cottbus", 
+        anfitriao: "BTU", 
+        imagem: "assets/atividade-11.jpg", 
+        alt: "Food stalls" 
+    },
+
+    { 
+        id: "football-tournament", 
+        titulo: "Football Tournament", 
+        descricao: "Mixed international teams compete in a friendly tournament.", 
+        categoria: "Sports", 
+        data: "1 March 2026", 
+        local: "Poznań", 
+        anfitriao: "PUT", 
+        imagem: "assets/atividade-12.jpg", 
+        alt: "Football match"
+    },
+
+    { 
+        id: "photo-walk", 
+        titulo: "Photo Walk", 
+        descricao: "Capture the city through the lens with fellow students.", 
+        categoria: "Culture", 
+        data: "20 February 2026", 
+        local: "Split", 
+        anfitriao: "UNIST", 
+        imagem: "assets/atividade-13.jpg", 
+        alt: "Students taking photos" 
+    },
+
+    { 
+        id: "chess-open", 
+        titulo: "Chess Open", 
+        descricao: "A relaxed chess tournament for beginners and experts.", 
+        categoria: "Games", 
+        data: "10 February 2026", 
+        local: "Mons", 
+        anfitriao: "UMONS", 
+        imagem: "assets/atividade-14.jpg", 
+        alt: "Chess boards" 
+    },
+
+    {
+        id: "campus-orienteering", 
+        titulo: "Campus Orienteering", 
+        descricao: "Find the checkpoints around campus in the fastest time.", 
+        categoria: "Physical Stands", 
+        data: "28 January 2026", 
+        local: "Vaasa", 
+        anfitriao: "UVA", 
+        imagem: "assets/atividade-15.jpg", 
+        alt: "Orienteering map" 
+    },
+
+    { 
+        id: "winter-lights-party", 
+        titulo: "Winter Lights Party", 
+        descricao: "Celebrate the season with music, lights and hot drinks.", 
+        categoria: "Celebrations", 
+        data: "15 January 2026", 
+        local: "Cartagena", 
+        anfitriao: "UPCT", 
+        imagem: "assets/atividade-16.jpg", 
+        alt: "Winter lights" 
+    }
+
+
+    
+];
+document.addEventListener("DOMContentLoaded", function () {
+    construirPesquisa();
+    criarPesquisa(document.getElementById("pesquisa-desktop"));
+    criarPesquisa(document.getElementById("pesquisa-movel"));
+
+    if (document.getElementById("roda")) {
+        iniciarFiltros();
+    }
+});

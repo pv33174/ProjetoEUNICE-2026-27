@@ -195,7 +195,7 @@ header {
 .bar {
   position: absolute;
   top: 16.7vh;
-  height: 40vh;
+  height: 42.3vh;
   border-radius: 16vh;
   background-color: rgb(25, 23, 26);
 }
@@ -1590,7 +1590,7 @@ footer {
 /* ===== Versão animada ===== */
 /* A secção define a "linha do tempo": o scroll dentro dela */
 .scroll-section {
-  height: 500vh;
+  height: 200vh;
   /* quanto maior, mais lenta a animação */
   view-timeline: --sec block;
   /* o scroll desta secção passa a ser o "relógio" */
@@ -1643,7 +1643,7 @@ footer {
 /* 2) Símbolo: cresce, roda e depois desaparece */
 .hero-logo {
   animation-name: logo-cresce, logo-desaparece;
-  animation-range: contain 0% contain 50%, contain 50% contain 60%;
+  animation-range: contain 0% contain 40%, contain 50% contain 60%;
 }
 
 @keyframes logo-cresce {
@@ -1675,47 +1675,45 @@ footer {
 
 /* 3) Barra: nasce exatamente onde está a peça, estica para a esquerda e fica cinzenta */
 .bar {
-  animation-name: barra-estica, barra-cor, barra-opacidade;
-  animation-range: contain 50% contain 85%, contain 60% contain 85%, contain 0% contain 100%;
+  left: calc(50vw - 15vh);  /* posição inicial = onde está a peça preta */
+  width: 140vh;  /* largura inicial */
+
+  animation-name: barra-estica, barra-aparece, barra-cor;  /* uma só animação para tudo */
+  /* começa e acaba ao mesmo tempo, sem desfasamentos */
+  animation-range: contain 50% contain 85%, contain 48% contain 50%, contain 60% contain 85%;   
+  animation-timing-function: ease-in-out, linear, linear;   /* movimento suave no início e no fim */
 }
 
 @keyframes barra-estica {
   from {
-    left: calc(50vw - 15vh);
-    width: 140vh;
+    left: calc(50vw - 15vh); /* estado inicial: mesma posição da peça */
+    width: 140vh; /* mesma largura inicial */
+    background-color: rgb(180, 180, 182); /* cor inicial: cinzento */
   }
-
   to {
-    left: -5vw;
-    width: 110vw;
+    left: -10vw; /* termina colada à esquerda, ligeiramente fora do ecrã */
+    width: 140vw; /* ocupa o ecrã todo */
+    background-color: rgb(222, 222, 222); /* cor final: cinzento */
   }
 }
 
 @keyframes barra-cor {
   from {
-    background-color: rgb(25, 23, 26);
+    background-color: rgb(114, 111, 114);
   }
 
   to {
-    background-color: rgb(142, 142, 142);
+    background-color: rgb(228, 228, 228);
   }
 }
 
-@keyframes barra-opacidade {
-
-  0%,
-  49% {
-    opacity: 0;
+/* só controla a opacidade */
+@keyframes barra-aparece {
+  from {
+    opacity: 0;  /* invisível */
   }
-
-  50%,
-  85% {
-    opacity: 1;
-  }
-
-  95%,
-  100% {
-    opacity: 0;
+  to {
+    opacity: 1;  /* visível */
   }
 }
 
