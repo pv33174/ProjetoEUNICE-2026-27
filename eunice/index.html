@@ -15,118 +15,116 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
-<header class="topo">
-  <div class="topo-interior">
-    <div class="marca">
-      <a class="logo" href="index.html" aria-label="EUNICE European University - Back to Home">
-        <img src="assets/eunice-logo-white.png" alt="EUNICE European University">
-      </a>
-      <span class="divisor" aria-hidden="true"></span>
-      <span class="periodo">2023-2027</span>
-    </div>
-    <div class="topo-direita">
-      <nav>
-        <a class="ativo" href="index.html">Home</a>
-        <a href="activities.html">Activities</a>
-        <a href="about.html">About</a>
-      </nav>
-      <div id="pesquisa-desktop" class="pesquisa"></div>
-    </div>
-  </div>
-</header>
-<main>
-  <section class="scroll-section">
-    <div class="stage">
-      <!-- Texto do hero -->
-      <div class="hero-text">
-        <h1>EUNICE Activities Portfolio</h1>
-        <p>Discover the projects, events, and shared experiences created across the EUNICE alliance between 2023 and 2027 that connected students throughout Europe.</p>
-        <a class="btn" href="#activities">Discover Activities</a>
+  <header class="topo">
+    <div class="topo-interior">
+      <div class="marca">
+        <a class="logo" href="index.html" aria-label="EUNICE European University - Back to Home">
+          <img src="assets/eunice-logo-white.png" alt="EUNICE European University">
+        </a>
+        <span class="divisor" aria-hidden="true"></span>
+        <span class="periodo">2023-2027</span>
       </div>
-
-      <!-- Símbolo "e" (posição e tamanho controlados pelo JS) -->
-      <img class="hero-logo" id="heroLogo" src="assets/eunice-logo_black.svg" alt="EUNICE logo">
-
-      <!-- Barra horizontal -->
-      <div class="bar" id="bar"></div>
-
-      <div class="container stats">
-        <div class="stat">
-          <p class="stat-number">10</p>
-          <p class="stat-title">Countries</p>
-          <p class="stat-desc">Schools and campuses within the EUNICE <br> network</p>
-        </div>
-        <div class="stat">
-          <p class="stat-number">25+</p>
-          <p class="stat-title">Activities</p>
-          <p class="stat-desc">Joint workshops, clubs & extracurricular <br> events</p>
-        </div>
-        <div class="stat">
-          <p class="stat-number">1,500+</p>
-          <p class="stat-title">Active Students</p>
-          <p class="stat-desc">Involved across all initiatives and shared <br> activities</p>
-        </div>
+      <div class="topo-direita">
+        <nav>
+          <a class="ativo" href="index.html">Home</a>
+          <a href="activities.html">Activities</a>
+          <a href="about.html">About</a>
+        </nav>
+        <div id="pesquisa-desktop" class="pesquisa"></div>
       </div>
     </div>
-  </section>
+  </header>
+  <main>
+    <section class="scroll-section">
+      <div class="stage">
+        <!-- Texto do hero -->
+        <div class="hero-text">
+          <h1>EUNICE Activities Portfolio</h1>
+          <p>Discover the projects, events, and shared experiences created across the EUNICE alliance between 2023 and 2027 that connected students throughout Europe.</p>
+          <a class="btn" href="#activities">Discover Activities</a>
+        </div>
 
+        <!-- Símbolo "e" -->
+        <img class="hero-logo" id="heroLogo" src="assets/eunice-logo_black.svg" alt="EUNICE logo">
 
-  <section class="testimonials">
+        <!-- Barra horizontal -->
+        <div class="bar"></div>
+
+        <!-- Estatísticas -->
+        <div class="stats">
+          <div class="stats-grid">
+            <div class="stat">
+              <p class="stat-number">10</p>
+              <p class="stat-title">Countries</p>
+              <p class="stat-desc">Schools and campuses within the EUNICE <br> network</p>
+            </div>
+            <div class="stat">
+              <p class="stat-number">25+</p>
+              <p class="stat-title">Activities</p>
+              <p class="stat-desc">Joint workshops, clubs & extracurricular <br> events</p>
+            </div>
+            <div class="stat">
+              <p class="stat-number">1,500+</p>
+              <p class="stat-title">Active Students</p>
+              <p class="stat-desc">Involved across all initiatives and shared <br> activities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials">
+      <div class="container">
+        <div class="t-wrap">
+          <button class="arrow" id="t-prev" type="button">&lsaquo;</button>
+          <div class="t-card">
+            <div>
+              <blockquote id="t-quote"></blockquote>
+              <b id="t-name"></b>
+              <div class="role" id="t-role"></div>
+              <div class="inst" id="t-inst"></div>
+            </div>
+          </div>
+          <button class="arrow" id="t-next" type="button">&rsaquo;</button>
+        </div>
+        <div class="dots" id="t-dots"></div>
+      </div>
+    </section>
+  </main>
+  <footer>
     <div class="container">
-      <div class="t-wrap">
-        <button class="arrow" id="t-prev" type="button">&lsaquo;</button>
-        <div class="t-card">
-          <div>
-            <blockquote id="t-quote"></blockquote>
-            <b id="t-name"></b>
-            <div class="role" id="t-role"></div>
-            <div class="inst" id="t-inst"></div>
+      <div class="footer-cols">
+
+        <!-- Coluna esquerda -->
+        <div class="footer-left">
+          <div class="footer-logos">
+            <img class="logo-eunice" src="assets/eunice-logo-white.png" alt="EUNICE European University's logo">
+            <img class="logo-eu" src="assets/co-funded_by_the_eu_white.png" alt="Co-funded by the European Union's logo">
           </div>
-        </div>
-        <button class="arrow" id="t-next" type="button">&rsaquo;</button>
-      </div>
-      <div class="dots" id="t-dots"></div>
-    </div>
-</section>
-</main>
-<footer>
-  <div class="container">
-    <div class="footer-cols">
-
-      <!-- Coluna esquerda -->
-      <div class="footer-left">
-        <div class="footer-logos">
-          <img class="logo-eunice" src="assets/eunice-logo-white.png" alt="EUNICE European University's logo">
-          <img class="logo-eu" src="assets/co-funded_by_the_eu_white.png" alt="Co-funded by the European Union's logo">
-        </div>
-        <p class="disclaimer">The content of this website represents the views of the authors only and is their sole responsibility. The European Commission and the Agency do not accept any responsibility for use that may be made of the information it contains.</p>
-      </div>
-
-      <!-- Coluna direita -->
-      <div class="footer-right">
-        <div class="social-icons">
-          <a href="https://www.facebook.com/euniceuniversity/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="assets/1bd27.svg" alt=""></a>
-          <a href="https://www.youtube.com/@euniceuniversity" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="assets/2d2a8.svg" alt=""></a>
-          <a href="https://www.linkedin.com/company/eunice-european-university/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="assets/5a72d.svg" alt=""></a>
-          <a href="https://www.instagram.com/eunice_uni_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/a22d2.svg" alt=""></a>
+          <p class="disclaimer">The content of this website represents the views of the authors only and is their sole responsibility. The European Commission and the Agency do not accept any responsibility for use that may be made of the information it contains.</p>
         </div>
 
-        <dl class="contacts">
-          <div>
-            <dt class="label">General Inquiries</dt>
-            <dd><a class="email" href="mailto:eunice@unican.es">eunice@unican.es</a></dd>
+        <!-- Coluna direita -->
+        <div class="footer-right">
+          <div class="social-icons">
+            <a href="https://www.facebook.com/euniceuniversity/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="assets/1bd27.svg" alt=""></a>
+            <a href="https://www.youtube.com/@euniceuniversity" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="assets/2d2a8.svg" alt=""></a>
+            <a href="https://www.linkedin.com/company/eunice-european-university/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="assets/5a72d.svg" alt=""></a>
+            <a href="https://www.instagram.com/eunice_uni_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/a22d2.svg" alt=""></a>
           </div>
-          <div>
-            <dt class="label">Alliance Secretariat</dt>
-            <dd class="address">Brussels Coordinating Office, Belgium</dd>
-          </div>
-        </dl>
+
+          <dl class="contacts">
+            <div>
+              <dt class="label">General Inquiries</dt>
+              <dd><a class="email" href="mailto:eunice@unican.es">eunice@unican.es</a></dd>
+            </div>
+            <div>
+              <dt class="label">Alliance Secretariat</dt>
+              <dd class="address">Brussels Coordinating Office, Belgium</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </div>
-  </div>
-</footer>
-
-
-
+  </footer>
 </body>
 </html>
