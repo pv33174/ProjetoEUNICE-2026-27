@@ -147,15 +147,12 @@ header {
 /* Texto */
 .hero-text {
   position: relative;
-  /* necessário para o "top" funcionar na animação ???*/
   max-width: 560px;
   margin-left: 11vw;
-  /* (!) AVALIAR vw*/
 }
 
 .hero-text h1 {
   font-size: clamp(36px, 5vw, 64px);
-  /*(!)AVALIAR ISTO  e vw*/
   line-height: 1.1;
   /*line height*/
   margin-bottom: 24px;
@@ -181,7 +178,6 @@ header {
   background: #000;
 }
 
-
 /* Símbolo*/
 .hero-logo {
   position: absolute;
@@ -196,7 +192,7 @@ header {
   position: absolute;
   top: 16.7vh;
   height: 42.3vh;
-  border-radius: 16vh;
+  border-radius: 14vh;
   background-color: rgb(25, 23, 26);
 }
 
@@ -1590,15 +1586,12 @@ footer {
 /* ===== Versão animada ===== */
 /* A secção define a "linha do tempo": o scroll dentro dela */
 .scroll-section {
-  height: 200vh;
-  /* quanto maior, mais lenta a animação */
-  view-timeline: --sec block;
-  /* o scroll desta secção passa a ser o "relógio" */
+  height: 190vh; /* quanto maior, mais lenta a animação */
+  view-timeline: --sec block; /* o scroll desta secção passa a ser o "relógio" */
 }
 
 .stage {
-  position: sticky;
-  /* fica parado no ecrã enquanto fazes scroll */
+  position: sticky; /* fica parado no ecrã enquanto fazes scroll */
   top: 0;
   height: 100vh;
   overflow: hidden;
@@ -1612,8 +1605,7 @@ footer {
 .hero-logo,
 .bar,
 .stats {
-  animation-duration: 1ms;
-  /* o Firefox precisa de um valor diferente de 0 */
+  animation-duration: 1ms; /* o Firefox precisa de um valor diferente de 0 */
   animation-timing-function: linear;
   animation-fill-mode: both;
   animation-timeline: --sec;
@@ -1623,7 +1615,6 @@ footer {
   position: relative;
   max-width: 560px;
   margin-left: 11vw;
-  /* novo: afasta o texto da esquerda do ecrã */
   animation-name: texto-sai;
   animation-range: contain 0% contain 15%;
 }
@@ -1642,32 +1633,43 @@ footer {
 
 /* 2) Símbolo: cresce, roda e depois desaparece */
 .hero-logo {
-  animation-name: logo-cresce, logo-desaparece;
-  animation-range: contain 0% contain 40%, contain 50% contain 60%;
+  animation-name: logo;
+  animation-range: contain 0% contain 60%;
 }
 
-@keyframes logo-cresce {
-  from {
-    width: 300px;
+@keyframes logo {
+  0% {
+    width: 42vh; /*tamanho inicial do logo */
     left: 66vw;
     top: 25vh;
     rotate: 0deg;
+    opacity: 1;
   }
 
-  to {
+  /* 40% do scroll: acabou de crescer */
+  66.67% {
     width: 270vh;
     left: calc(50vw - 170vh);
     top: calc(50vh - 141vh);
     rotate: 45deg;
-  }
-}
-
-@keyframes logo-desaparece {
-  from {
     opacity: 1;
   }
 
-  to {
+  /* 50% do scroll: continua parado, prestes a desaparecer */
+  83.33% {
+    width: 270vh;
+    left: calc(50vw - 170vh);
+    top: calc(50vh - 141vh);
+    rotate: 45deg;
+    opacity: 1;
+  }
+
+  /* 60% do scroll: desaparece */
+  100% {
+    width: 270vh;
+    left: calc(50vw - 170vh);
+    top: calc(50vh - 141vh);
+    rotate: 45deg;
     opacity: 0;
   }
 }
@@ -1675,45 +1677,34 @@ footer {
 
 /* 3) Barra: nasce exatamente onde está a peça, estica para a esquerda e fica cinzenta */
 .bar {
-  left: calc(50vw - 15vh);  /* posição inicial = onde está a peça preta */
-  width: 140vh;  /* largura inicial */
+  opacity: 0;
+  /* estado base = onde está a peça preta (igual ao teu original) */
+  left: calc(50vw - 20vh);
+  width: 145vh;
 
-  animation-name: barra-estica, barra-aparece, barra-cor;  /* uma só animação para tudo */
-  /* começa e acaba ao mesmo tempo, sem desfasamentos */
-  animation-range: contain 50% contain 85%, contain 48% contain 50%, contain 60% contain 85%;   
-  animation-timing-function: ease-in-out, linear, linear;   /* movimento suave no início e no fim */
+  animation-name: barra;
+  animation-range: contain 40% contain 85%;
 }
 
-@keyframes barra-estica {
-  from {
-    left: calc(50vw - 15vh); /* estado inicial: mesma posição da peça */
-    width: 140vh; /* mesma largura inicial */
-    background-color: rgb(180, 180, 182); /* cor inicial: cinzento */
+@keyframes barra {
+  0% {
+    opacity: 0;
+    left: calc(50vw - 20vh);
+    width: 145vh;
+    background-color: rgb(26, 23, 27);
   }
-  to {
-    left: -10vw; /* termina colada à esquerda, ligeiramente fora do ecrã */
-    width: 140vw; /* ocupa o ecrã todo */
-    background-color: rgb(222, 222, 222); /* cor final: cinzento */
+  5% {
+    opacity: 1;
+    background-color: rgb(26, 23, 27);   /* mantém escura quando surge */
   }
-}
-
-@keyframes barra-cor {
-  from {
-    background-color: rgb(114, 111, 114);
+  50% {
+    background-color: rgb(39, 36, 39);   /* continua escura a meio do movimento */
   }
-
-  to {
-    background-color: rgb(228, 228, 228);
-  }
-}
-
-/* só controla a opacidade */
-@keyframes barra-aparece {
-  from {
-    opacity: 0;  /* invisível */
-  }
-  to {
-    opacity: 1;  /* visível */
+  100% {
+    opacity: 1;
+    left: -10vw;
+    width: 145vw;
+    background-color: rgb(235, 235, 235);   /* fica cinzenta no fim */
   }
 }
 
