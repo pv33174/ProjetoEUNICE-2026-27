@@ -127,19 +127,16 @@ header {
 
 /* ===== Hero ===== */
 .scroll-section {
-  height: 500vh;
+  height: 190vh;
   /* (!) AVALIAR vh quanto maior, mais lenta a animação */
   position: relative;
 }
 
 .stage {
   position: sticky;
-  /*explicar o sticky */
   top: 0;
   height: 100vh;
   overflow: hidden;
-  /*explicar o overflow */
-  background: #f9fafb;
   display: flex;
   align-items: center;
 }
@@ -199,19 +196,14 @@ header {
 /* ===== Estatísticas ===== */
 .stats {
   position: absolute;
-  top: calc(16.7vh + 20vh);
-  /* igual ao top da .bar */
+  top: 16.7vh;
+  height: 42.3vh;
   left: 0;
   width: 100%;
-  max-width: none;
-  height: auto;
-  box-sizing: border-box;
-  padding: 0;
-  background: none;
   display: flex;
   align-items: center;
   justify-content: center;
-  pointer-events: none;
+  pointer-events: none;                 /*AVALIAR ISTO (!)*/
   animation-name: stats-surgem;
   animation-range: contain 0% contain 100%;
 }
@@ -219,8 +211,9 @@ header {
 .stats-grid {
   display: flex;
   align-items: center;
-  width: auto;
-  margin: 0 auto;
+  justify-content: center;
+  width: max-content;
+  transform: translateY(-12vh);
 }
 
 .stat {
