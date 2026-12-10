@@ -52,7 +52,7 @@ var atividades = [
   "id": "balance-and-breathe",
   "titulo": "Balance & Breathe",
   "descricao": "A friendly outdoor session focused on mobility, balance, and breath.",
-  "categoria": "Physical Stands",
+  "categoria": "Sustainability",
   "imagem": "activities/balance-and-breathe.jpg",
   "alt": "An instructor leading a group by a swimming pool",
   "data": "14 May 2026",
@@ -112,7 +112,7 @@ var atividades = [
   "id": "everyday-strength",
   "titulo": "Everyday Strength",
   "descricao": "Build confidence with simple standing exercises for all abilities.",
-  "categoria": "Physical Stands",
+  "categoria": "Sustainability",
   "imagem": "activities/everyday-strength.jpg",
   "alt": "A group taking part in a gym activity",
   "data": "24 February 2026",
@@ -172,7 +172,7 @@ var atividades = [
   "id": "posture-workshop",
   "titulo": "Posture Workshop",
   "descricao": "Practical guidance for moving comfortably throughout the day.",
-  "categoria": "Physical Stands",
+  "categoria": "Sustainability",
   "imagem": "activities/posture-workshop.jpg",
   "alt": "A participant throwing a ball during a sports activity",
   "data": "19 November 2025",
@@ -194,7 +194,7 @@ var atividades = [
  }
 ];
 
-var categorias = ["All","Sports","Culture","Celebrations","Physical Stands","Games"];
+var categorias = ["All","Sports","Culture","Celebrations","Sustainability","Games"];
 
 var estatisticas = [{"valor": "10", "rotulo": "COUNTRIES", "descricao": "Schools and campuses within the Eunice network"}, {"valor": "25+", "rotulo": "Activities", "descricao": "Joint workshops, clubs & extracurricular events hosted"}, {"valor": "1,500+", "rotulo": "ACTIVE Students", "descricao": "Students participating across all initiatives"}];
 
@@ -669,8 +669,8 @@ function iniciarSocial() {
 
 // ---------- Activities: filtros (roda interativa + pílulas) e lista ----------
 var categoriaAtual = null;
-var categoriasRoda = ["Sports", "Culture", "Celebrations", "Physical Stands", "Games"];
-var coresRoda = { "Culture": "#88AEFF", "Celebrations": "#C897F4", "Sports": "#FF8379", "Physical Stands": "#71C966", "Games": "#E2C069" };
+var categoriasRoda = ["Sports", "Culture", "Community", "Sustainability", "Games"];
+var coresRoda = { "Culture": "#88AEFF", "Celebrations": "#C897F4", "Sports": "#FF8379", "Sustainability": "#71C966", "Games": "#E2C069" };
 var rotacao = -90;
 var temporizador = null;
 var iconeTag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>';
@@ -694,7 +694,7 @@ function desenharRoda() {
     for (var i = 0; i < categoriasRoda.length; i++) {
         var cat = categoriasRoda[i];
         var p = ponto(i * 72, 117);
-        var texto = (cat === "Physical Stands")
+        var texto = (cat === "Sustainability")
             ? '<tspan x="' + p.x + '" dy="-0.45em">Physical</tspan><tspan x="' + p.x + '" dy="1.15em">Stands</tspan>'
             : cat;
         html += '<g data-cat="' + cat + '" role="button" tabindex="0" aria-label="' + cat + '">' +
@@ -974,7 +974,7 @@ window.addEventListener("hashchange", function () {
 
 // Dados da Página Activities
 
-var categorias = ["All", "Sports", "Culture", "Celebrations", "Physical Stands", "Games"];
+var categorias = ["All", "Sports", "Culture", "Community", "Sustainability", "Games"];
 
 var atividades = [
     { 
@@ -1029,7 +1029,7 @@ var atividades = [
         id: "balance-and-breathe", 
         titulo: "Balance & Breathe", 
         descricao: "A friendly outdoor session focused on mobility, balance, and breath.", 
-        categoria: "Physical Stands", 
+        categoria: "Sustainability", 
         data: "14 May 2026", 
         local: "Vaasa", 
         anfitriao: "UVA", 
@@ -1089,7 +1089,7 @@ var atividades = [
         id: "yoga-in-the-park", 
         titulo: "Yoga in the Park", 
         descricao: "Gentle morning yoga for all levels, mats provided.", 
-        categoria: "Physical Stands", 
+        categoria: "Sustainability", 
         data: "25 March 2026", 
         local: "Porto", 
         anfitriao: "EUNICE Sports", 
@@ -1149,7 +1149,7 @@ var atividades = [
         id: "campus-orienteering", 
         titulo: "Campus Orienteering", 
         descricao: "Find the checkpoints around campus in the fastest time.", 
-        categoria: "Physical Stands", 
+        categoria: "Sustainability", 
         data: "28 January 2026", 
         local: "Vaasa", 
         anfitriao: "UVA", 
