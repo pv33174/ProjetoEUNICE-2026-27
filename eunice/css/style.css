@@ -34,7 +34,7 @@ ul {
 header {
   position: sticky;
   top: 0;
-  z-index: 10;
+  z-index: 1000;
   background: #272727;
   border-bottom: 1px solid #333;
 }
