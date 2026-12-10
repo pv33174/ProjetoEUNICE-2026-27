@@ -40,7 +40,7 @@ var atividades = [
   "id": "neighbourhood-picnic",
   "titulo": "Neighbourhood Picnic",
   "descricao": "Bring something to share and spend a relaxed afternoon together.",
-  "categoria": "Celebrations",
+  "categoria": "Community",
   "imagem": "activities/neighbourhood-picnic.jpg",
   "alt": "People gathered around a canopy outdoors",
   "data": "30 May 2026",
@@ -100,7 +100,7 @@ var atividades = [
   "id": "summer-field-day",
   "titulo": "Summer Field Day",
   "descricao": "A joyful afternoon of team relays, music, and seasonal treats.",
-  "categoria": "Celebrations",
+  "categoria": "Community",
   "imagem": "activities/summer-field-day.jpg",
   "alt": "Children taking part in an outdoor balloon race",
   "data": "8 March 2026",
@@ -160,7 +160,7 @@ var atividades = [
   "id": "welcome-weekend",
   "titulo": "Welcome Weekend",
   "descricao": "Meet neighbours, discover local groups, and celebrate new beginnings.",
-  "categoria": "Celebrations",
+  "categoria": "Community",
   "imagem": "activities/welcome-weekend.jpg",
   "alt": "People sitting together in a circle outdoors",
   "data": "3 December 2025",
@@ -194,7 +194,7 @@ var atividades = [
  }
 ];
 
-var categorias = ["All","Sports","Culture","Celebrations","Sustainability","Games"];
+var categorias = ["All","Sports","Culture","Community","Sustainability","Games"];
 
 var estatisticas = [{"valor": "10", "rotulo": "COUNTRIES", "descricao": "Schools and campuses within the Eunice network"}, {"valor": "25+", "rotulo": "Activities", "descricao": "Joint workshops, clubs & extracurricular events hosted"}, {"valor": "1,500+", "rotulo": "ACTIVE Students", "descricao": "Students participating across all initiatives"}];
 
@@ -670,7 +670,7 @@ function iniciarSocial() {
 // ---------- Activities: filtros (roda interativa + pílulas) e lista ----------
 var categoriaAtual = null;
 var categoriasRoda = ["Sports", "Culture", "Community", "Sustainability", "Games"];
-var coresRoda = { "Culture": "#88AEFF", "Celebrations": "#C897F4", "Sports": "#FF8379", "Sustainability": "#71C966", "Games": "#E2C069" };
+var coresRoda = { "Culture": "#88AEFF", "Community": "#C897F4", "Sports": "#FF8379", "Sustainability": "#71C966", "Games": "#E2C069" };
 var rotacao = -90;
 var temporizador = null;
 var iconeTag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>';
@@ -1017,7 +1017,7 @@ var atividades = [
         id: "neighbourhood-picnic", 
         titulo: "Neighbourhood Picnic", 
         descricao: "Bring something to share and spend a relaxed afternoon together.", 
-        categoria: "Celebrations", 
+        categoria: "Community", 
         data: "30 May 2026", 
         local: "Poznań", 
         anfitriao: "PUT", 
@@ -1065,7 +1065,7 @@ var atividades = [
         id: "open-air-cinema", 
         titulo: "Open-Air Cinema",
         descricao: "Settle in under the evening sky for a shared film night.", 
-        categoria: "Celebrations", 
+        categoria: "Community", 
         data: "10 April 2026", 
         local: "Split", 
         anfitriao: "UNIST", 
@@ -1101,7 +1101,7 @@ var atividades = [
         id: "street-food-festival", 
         titulo: "Street Food Festival", 
         descricao: "Taste dishes from every EUNICE country in one afternoon.", 
-        categoria: "Celebrations", 
+        categoria: "Community", 
         data: "15 March 2026", 
         local: "Cottbus", 
         anfitriao: "BTU", 
@@ -1161,7 +1161,7 @@ var atividades = [
         id: "winter-lights-party", 
         titulo: "Winter Lights Party", 
         descricao: "Celebrate the season with music, lights and hot drinks.", 
-        categoria: "Celebrations", 
+        categoria: "Community", 
         data: "15 January 2026", 
         local: "Cartagena", 
         anfitriao: "UPCT", 
