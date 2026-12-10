@@ -1844,3 +1844,125 @@ footer {
   95%, 100% { opacity: 1; }
 }
 
+
+
+
+
+/* ===== Botão hambúrguer ===== */
+.hamburguer {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.hamburguer svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* ===== Menu mobile ===== */
+.menu-movel {
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 24px 24px;
+  background: #262626;
+}
+
+.menu-movel.aberto {
+  display: flex;
+}
+
+.menu-movel a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.menu-movel a.ativo {
+  font-weight: 700;
+  color: #4a90e2;
+}
+
+/* ===== Ecrãs pequenos ===== */
+@media (max-width: 900px) {
+  .topo-direita {
+    display: none;
+  }
+
+  .hamburguer {
+    display: block;
+  }
+}
+
+
+/* ===== Cabeçalho da página de detalhe ===== */
+.detalhe-cabecalho {
+  background: none;
+  padding: 0;
+  margin-bottom: 40px;
+  position: static;
+  height: auto;
+}
+
+.detalhe-cabecalho h1 {
+  color: #111;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin: 12px 0 16px;
+}
+
+.detalhe-migalhas {
+  display: flex;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.detalhe-migalhas a {
+  color: #666;
+  text-decoration: none;
+}
+
+.detalhe-migalhas .atual {
+  color: #4a90e2;
+  font-weight: 600;
+}
+
+.detalhe-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  color: #555;
+}
+
+
+/* ===== Tirar a linha por baixo da data/local ===== */
+.detalhe-cabecalho {
+  border: none;
+}
+
+/* ===== Texto ao lado das imagens (como no Figma) ===== */
+.detalhe-grelha {
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .detalhe-grelha #intro {
+    position: fixed;
+    top: 340px;
+    right: max(32px, calc((100% - 1280px) / 2 + 32px));
+    width: calc((min(100%, 1280px) - 88px) / 3.06);
+    padding: 0;
+    background: none;
+  }
+}
+
+/* a secção de baixo e o rodapé passam por cima do texto */
+.mais-atividades,
+footer {
+  position: relative;
+  z-index: 20;
+}
