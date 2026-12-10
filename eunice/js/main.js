@@ -619,7 +619,7 @@ function iniciarSocial() {
 
 // ---------- Activities: filtros (roda interativa + pílulas) e lista ----------
 var categoriaAtual = null;
-var categoriasRoda = ["Sports", "Culture", "Celebrations", "Physical Stands", "Games"];
+var categoriasRoda = ["Sports", "Culture", "Community", "Sustainability", "Games"];
 var coresRoda = { "Culture": "#88AEFF", "Celebrations": "#C897F4", "Sports": "#FF8379", "Physical Stands": "#71C966", "Games": "#E2C069" };
 var rotacao = -90;
 var temporizador = null;
