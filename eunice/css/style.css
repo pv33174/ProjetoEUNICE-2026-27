@@ -940,6 +940,8 @@ footer {
   background-color: #555555;
   color: #ffffff;
   padding: 48px 32px;
+  position: relative;   
+  overflow: hidden;     /* corta o boneco fora do header */
 }
 
 .faixa.grande {
@@ -952,6 +954,8 @@ footer {
   width: 100%;
   max-width: 1280px;
   margin: 0 auto;
+  position: relative; 
+  z-index: 2;           /* garante que o texto fica por cima */
 }
 
 .migalhas {
@@ -985,6 +989,24 @@ footer {
   letter-spacing: -0.025em;
   color: #ffffff;
 }
+/* ---------- AnimaçãoBicicleta ---------- */
+/* ----------
+.ciclista {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 90px;
+  width: auto;
+  z-index: 1;
+  pointer-events: none;
+  animation: atravessar 12s linear infinite;
+}
+
+@keyframes atravessar {
+  from { transform: translateX(100vw); }
+  to   { transform: translateX(-100%); }
+}
+---------- */
 /* ---------- Pesquisa (cabeçalho) ---------- */
 .pesquisa input {
   width: 320px;
