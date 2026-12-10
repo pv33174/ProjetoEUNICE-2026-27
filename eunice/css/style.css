@@ -8,7 +8,7 @@
 body {
   font-family: 'Poppins', sans-serif;
   color: #1e1e1e;
-  background: #fff;
+  background: #f9fafb;;
 }
 
 a {
@@ -262,9 +262,14 @@ header {
 
 /* ===== Testemunhos ===== */
 .testimonials { 
-  padding: 96px 0; 
-  text-align: center; 
+  padding: 96px 0;
+  text-align: center;
   font-family: 'Poppins', sans-serif;
+
+  /* novo: sobe por cima do azul que sobra do stage */
+  position: relative;
+  z-index: 1;
+  margin-top: -40vh;
 }
 
 .testimonials h2 {
