@@ -926,7 +926,7 @@ function mostrarDetalhe() {
         var imagem = summer ? detalheImgs + relacionadasSummer[r - 1] : o.imagem;
         rel += '<a class="cartao-rel" href="activity.html#' + o.id + '" aria-label="View activity: ' + o.titulo + '"><div class="topo-img"><img src="' + imagem + '" alt="' + o.alt + '"></div>' +
             '<div class="corpo"><span class="cat">' + o.categoria + '</span><h3>' + o.titulo + '</h3><p>' + o.descricao + '</p>' +
-            '<span class="ver">View activity <img src="' + detalheImgs + '1596f.svg" alt=""></span><span class="data">' + o.data + '</span></div></a>';
+            '<span class="ver">View <img src="' + detalheImgs + '1596f.svg" alt=""></span><span class="data">' + o.data + '</span></div></a>';
     }
     document.getElementById("relacionadas").innerHTML = rel;
     window.scrollTo(0, 0);
