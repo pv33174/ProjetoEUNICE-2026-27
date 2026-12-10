@@ -1853,3 +1853,43 @@ footer {
     display: block;
   }
 }
+
+
+/* ===== Cabeçalho da página de detalhe ===== */
+.detalhe-cabecalho {
+  background: none;
+  padding: 0;
+  margin-bottom: 40px;
+  position: static;
+  height: auto;
+}
+
+.detalhe-cabecalho h1 {
+  color: #111;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin: 12px 0 16px;
+}
+
+.detalhe-migalhas {
+  display: flex;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.detalhe-migalhas a {
+  color: #666;
+  text-decoration: none;
+}
+
+.detalhe-migalhas .atual {
+  color: #4a90e2;
+  font-weight: 600;
+}
+
+.detalhe-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  color: #555;
+}
