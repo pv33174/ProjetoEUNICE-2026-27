@@ -1126,3 +1126,19 @@ document.addEventListener("DOMContentLoaded", function () {
         iniciarFiltros();
     }
 });
+
+// ===== Ana  ===== 
+// About: ligar o HTML aos ids que o carrossel social espera
+(function () {
+  var mapa = { "nets": "seletor", "posts": "pista", "p-prev": "seta-ant", "p-next": "seta-seg" };
+  for (var velho in mapa) {
+    var el = document.getElementById(velho);
+    if (el) { el.id = mapa[velho]; }
+  }
+  var social = document.getElementById("latest-social");
+  if (social && !document.getElementById("estado")) {
+    var estado = document.createElement("div");
+    estado.id = "estado";
+    social.appendChild(estado);
+  }
+})();
