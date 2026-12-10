@@ -195,7 +195,7 @@ header {
 
 /* ===== Estatísticas ===== */
 .stats {
-  position: absolute;
+  position: relative;
   top: 16.7vh;
   height: 42.3vh;
   left: 0;
@@ -203,7 +203,6 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  pointer-events: none;                 /*AVALIAR ISTO (!)*/
   animation-name: stats-surgem;
   animation-range: contain 0% contain 100%;
 }
@@ -470,44 +469,89 @@ header {
   color: #1e1e1e;
 }
 
+
+
+
+
+
+
+
 .acordeao-item {
   background: #28292e;
   color: #fff;
   border-radius: 16px;
   margin-top: 12px;
   overflow: hidden;
+  transition: background-color 0.3s;
+  interpolate-size: allow-keywords;
 }
 
+.acordeao-item:hover {
+  background: #222328;
+}
+
+/* summary = "botão" */
 .acordeao-btn {
-  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: none;
-  border: 0;
-  color: #fff;
-  font-family: inherit;
+  gap: 16px;
+  min-height: 56px;
+  padding: 14px 24px;
   font-size: 16px;
   font-weight: 500;
-  text-align: left;
-  padding: 16px 24px;
   cursor: pointer;
+  list-style: none;          /* remove a seta nativa  */
 }
 
-.acordeao-btn span {
-  font-size: 24px;
+.acordeao-btn::-webkit-details-marker {
+  display: none;             /* remove a seta nativa (Safari) */
 }
 
-.acordeao-body {
-  display: none;
+/* ícone: círculo com + */
+.acordeao-icone {
+  /*O .acordeao-btn é um display: flex. Quando o título é comprido e falta espaço, o flexbox encolhe os filhos para caberem. Por defeito, flex-shrink é 1 (pode encolher).o ícone nunca encolhe: mantém sempre os 32×32px.*/
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.1);
+  background-image:
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(currentColor, currentColor);
+  background-position: center;
+  background-size: 14px 1px, 1px 14px;
+  background-repeat: no-repeat;
+  transition: transform 0.3s, background-color 0.3s, color 0.3s;
+}
+
+/* aberto: roda 45° (vira X), fica azul claro com traços escuros */
+.acordeao-item[open] .acordeao-icone {
+  transform: rotate(45deg);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #1e1e1e;
+}
+
+/* conteúdo (o próprio <p>) */
+.about-text .acordeao-item .acordeao-body {
+  margin: 0;
   padding: 20px 24px;
-  border-top: 1px solid #444;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   color: #d1d5db;
+  font-size: 15px;
   line-height: 1.7;
 }
 
-.acordeao-item.aberto .acordeao-body {
-  display: block;
+/* animação de abrir/fechar */
+.acordeao-item::details-content {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.3s ease-in-out, content-visibility 0.3s allow-discrete;
+}
+
+.acordeao-item[open]::details-content {
+  height: auto;
 }
 
 /* ===== Contact / Social ===== */
