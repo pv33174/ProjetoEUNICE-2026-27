@@ -1906,6 +1906,7 @@ footer {
 }
 
 .detalhe-grelha #intro {
+  position: sticky;
   background: none;
   padding: 0;
   border-radius: 0;
