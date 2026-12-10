@@ -1905,13 +1905,20 @@ footer {
   align-items: start;
 }
 
-.detalhe-grelha #intro {
-  position: sticky;
-  background: none;
-  padding: 0;
-  border-radius: 0;
-  box-shadow: none;
-  position: sticky;
-  top: 340px;
-  align-self: start;
+@media (min-width: 1024px) {
+  .detalhe-grelha #intro {
+    position: fixed;
+    top: 340px;
+    right: max(32px, calc((100% - 1280px) / 2 + 32px));
+    width: calc((min(100%, 1280px) - 88px) / 3.06);
+    padding: 0;
+    background: none;
+  }
+}
+
+/* a secção de baixo e o rodapé passam por cima do texto */
+.mais-atividades,
+footer {
+  position: relative;
+  z-index: 20;
 }
