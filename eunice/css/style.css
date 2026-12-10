@@ -470,7 +470,7 @@ header {
   color: #1e1e1e;
 }
 
-.acc {
+.acordeao-item {
   background: #28292e;
   color: #fff;
   border-radius: 16px;
@@ -478,7 +478,7 @@ header {
   overflow: hidden;
 }
 
-.acc-btn {
+.acordeao-btn {
   width: 100%;
   display: flex;
   justify-content: space-between;
@@ -494,11 +494,11 @@ header {
   cursor: pointer;
 }
 
-.acc-btn span {
+.acordeao-btn span {
   font-size: 24px;
 }
 
-.acc-body {
+.acordeao-body {
   display: none;
   padding: 20px 24px;
   border-top: 1px solid #444;
@@ -506,7 +506,7 @@ header {
   line-height: 1.7;
 }
 
-.acc.open .acc-body {
+.acordeao-item.aberto .acordeao-body {
   display: block;
 }
 
