@@ -695,7 +695,7 @@ function desenharRoda() {
         var cat = categoriasRoda[i];
         var p = ponto(i * 72, 117);
         var texto = (cat === "Sustainability")
-            ? '<tspan x="' + p.x + '" dy="-0.45em">Sustainability</tspan><tspan x="' + p.x + '" dy="1.15em">Stands</tspan>'
+            ? '<tspan x="' + p.x + '" dy="-0.45em">Sustainability</tspan><tspan x="' + p.x + '" dy="1.15em"></tspan>'
             : cat;
         html += '<g data-cat="' + cat + '" role="button" tabindex="0" aria-label="' + cat + '">' +
                 '<path d="' + caminhoSetor(i) + '" fill="' + coresRoda[cat] + '" stroke="#f4f2ed" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>' +
