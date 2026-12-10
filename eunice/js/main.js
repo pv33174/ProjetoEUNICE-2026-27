@@ -230,7 +230,57 @@ var testemunhos = [
   "citacao": "EUNICE brings our European university community together through unique cultural and interactive initiatives that develop practical skills and lifelong global networks.",
   "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
   "estrelas": 5
- }
+ },
+ {
+  "nome": "Lukas Brandt",
+  "funcao": "PhD Candidate",
+  "instituicao": "University of Catabria",
+  "citacao": "The joint research seminars connected me with colleagues across Europe and opened collaborations I never expected",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Sofia Marchetti",
+  "funcao": "Student",
+  "instituicao": "University of Catania",
+  "citacao": "My mobility semester through EUNICE changed how I see learning, teamwork and living in another culture.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Dr. Anna Kowalczyk",
+  "funcao": "Senior Lecture",
+  "instituicao": "Poznań University of Technology",
+  "citacao": "Co-teaching with partner universities has enriched my classroom and brought real international perspectives to students.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Marie Dubois",
+  "funcao": "Programme Officer",
+  "instituicao": "Université Polytechnique Hauts-de-France",
+  "citacao": "EUNICE makes cooperation between our campuses feel natural, with shared goals and a genuinely open community.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Nikos Alexiou",
+  "funcao": "Volunteer Coordinator",
+  "instituicao": "University of the Peloponnese",
+  "citacao": "Watching volunteers from different countries work together on local projects is the best proof of what the alliance achieves.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Jonas Virtanen",
+  "funcao": "Master's Student",
+  "instituicao": "University of Vaasa",
+  "citacao": "The Summer School gave me practical skills and friends from a dozen countries, all in just two weeks.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+
+
 ];
 
 var atual = 0;
