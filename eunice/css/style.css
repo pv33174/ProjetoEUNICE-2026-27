@@ -730,9 +730,65 @@ footer {
 }
 
 
+/* ===== Ana  ===== */
+/* About: esconder o título "Latest from EUNICE" */
+#latest-social h2 {
+  display: none;
+}
 
+/* About: quadrados das redes sociais */
+.nets .social-button {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 10px;
+  background: #e4e8ef;
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+}
 
+.nets .social-button:hover {
+  transform: translateY(-2px);
+}
 
+.nets .social-button svg {
+  width: 20px;
+  height: 20px;
+  fill: #8b93a1;
+}
+
+.nets .social-button .icon-cutout {
+  fill: #e4e8ef;
+}
+
+.nets .social-button .icon-line {
+  fill: none;
+  stroke: #e4e8ef;
+  stroke-width: 2;
+}
+
+.nets .social-button.selected {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.nets .social-button.selected svg {
+  fill: #fff;
+}
+
+.nets .social-button.youtube.selected { background: #ff0000; }
+.nets .social-button.linkedin.selected { background: #0a66c2; }
+.nets .social-button.facebook.selected { background: #1877f2; }
+.nets .social-button.instagram.selected {
+  background: linear-gradient(45deg, #f9a03c, #e1306c, #833ab4);
+}
+
+.nets .social-button.youtube.selected .icon-cutout { fill: #ff0000; }
+.nets .social-button.linkedin.selected .icon-cutout { fill: #0a66c2; }
+.nets .social-button.facebook.selected .icon-cutout { fill: #1877f2; }
+.nets .social-button.instagram.selected .icon-cutout { fill: #e1306c; }
+.nets .social-button.instagram.selected .icon-line { stroke: #e1306c; }
 
 
 
