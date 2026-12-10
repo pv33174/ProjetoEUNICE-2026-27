@@ -243,7 +243,9 @@ var instituicao = document.getElementById("t-inst");
 var caixaPontos = document.getElementById("t-dots");
 
 // criar os pontos (só se a caixa existir nesta página)
+// testemunhos: pontos, setas e primeiro (só na home)
 if (caixaPontos) {
+  // criar os pontos
   for (var i = 0; i < testemunhos.length; i++) {
     var ponto = document.createElement("button");
     ponto.setAttribute("data-i", i);
@@ -252,6 +254,17 @@ if (caixaPontos) {
     };
     caixaPontos.appendChild(ponto);
   }
+
+  // setas
+  document.getElementById("t-prev").onclick = function () {
+    mostrar(atual - 1);
+  };
+  document.getElementById("t-next").onclick = function () {
+    mostrar(atual + 1);
+  };
+
+  // mostrar o primeiro
+  mostrar(0);
 }
 
 // mostrar um testemunho
@@ -274,15 +287,7 @@ function mostrar(n) {
 }
 
 // setas
-document.getElementById("t-prev").onclick = function () {
-  mostrar(atual - 1);
-};
-document.getElementById("t-next").onclick = function () {
-  mostrar(atual + 1);
-};
 
-// mostrar o primeiro
-mostrar(0);
 
 var publicacoes = {
  "youtube": [
