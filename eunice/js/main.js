@@ -242,14 +242,16 @@ var funcao = document.getElementById("t-role");
 var instituicao = document.getElementById("t-inst");
 var caixaPontos = document.getElementById("t-dots");
 
-// criar os pontos
-for (var i = 0; i < testemunhos.length; i++) {
-  var ponto = document.createElement("button");
-  ponto.setAttribute("data-i", i);
-  ponto.onclick = function () {
-    mostrar(Number(this.getAttribute("data-i")));
-  };
-  caixaPontos.appendChild(ponto);
+// criar os pontos (só se a caixa existir nesta página)
+if (caixaPontos) {
+  for (var i = 0; i < testemunhos.length; i++) {
+    var ponto = document.createElement("button");
+    ponto.setAttribute("data-i", i);
+    ponto.onclick = function () {
+      mostrar(Number(this.getAttribute("data-i")));
+    };
+    caixaPontos.appendChild(ponto);
+  }
 }
 
 // mostrar um testemunho
