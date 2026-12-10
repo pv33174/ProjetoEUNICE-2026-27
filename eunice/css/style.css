@@ -644,12 +644,30 @@ header {
 }
 
 /* ===== Footer ===== */
+.footer-wrap {
+  position: relative;   /* referência para o GIF */
+}
+
 footer {
   background: #313131;
   color: #fff;
   padding: 64px 0 48px;
-}
+  margin:0;
 
+}
+.footer-anim {
+  position: absolute;
+  right: 5%;
+  bottom: 100%;                /* base do GIF encosta ao topo do footer */
+  transform: translateY(45%);  /* desce a parte das pernas para dentro do footer */
+  width: 380px;         /* tamanho do GIF  margin-left: 160vh;   margin-bottom:0;   position: relative; height: auto;  */ 
+  height:auto;
+  z-index: 1;
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  .footer-anim { display: none; }
+}
 .footer-cols {
   max-width: 896px;
   margin: 0 auto;
