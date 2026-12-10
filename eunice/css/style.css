@@ -1800,3 +1800,56 @@ footer {
   95%, 100% { opacity: 1; }
 }
 
+
+
+
+
+/* ===== Botão hambúrguer ===== */
+.hamburguer {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.hamburguer svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* ===== Menu mobile ===== */
+.menu-movel {
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 24px 24px;
+  background: #262626;
+}
+
+.menu-movel.aberto {
+  display: flex;
+}
+
+.menu-movel a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.menu-movel a.ativo {
+  font-weight: 700;
+  color: #4a90e2;
+}
+
+/* ===== Ecrãs pequenos ===== */
+@media (max-width: 900px) {
+  .topo-direita {
+    display: none;
+  }
+
+  .hamburguer {
+    display: block;
+  }
+}
