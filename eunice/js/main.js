@@ -40,7 +40,7 @@ var atividades = [
   "id": "neighbourhood-picnic",
   "titulo": "Neighbourhood Picnic",
   "descricao": "Bring something to share and spend a relaxed afternoon together.",
-  "categoria": "Celebrations",
+  "categoria": "Community",
   "imagem": "activities/neighbourhood-picnic.jpg",
   "alt": "People gathered around a canopy outdoors",
   "data": "30 May 2026",
@@ -52,7 +52,7 @@ var atividades = [
   "id": "balance-and-breathe",
   "titulo": "Balance & Breathe",
   "descricao": "A friendly outdoor session focused on mobility, balance, and breath.",
-  "categoria": "Physical Stands",
+  "categoria": "Sustainability",
   "imagem": "activities/balance-and-breathe.jpg",
   "alt": "An instructor leading a group by a swimming pool",
   "data": "14 May 2026",
@@ -100,7 +100,7 @@ var atividades = [
   "id": "summer-field-day",
   "titulo": "Summer Field Day",
   "descricao": "A joyful afternoon of team relays, music, and seasonal treats.",
-  "categoria": "Celebrations",
+  "categoria": "Community",
   "imagem": "activities/summer-field-day.jpg",
   "alt": "Children taking part in an outdoor balloon race",
   "data": "8 March 2026",
@@ -112,7 +112,7 @@ var atividades = [
   "id": "everyday-strength",
   "titulo": "Everyday Strength",
   "descricao": "Build confidence with simple standing exercises for all abilities.",
-  "categoria": "Physical Stands",
+  "categoria": "Sustainability",
   "imagem": "activities/everyday-strength.jpg",
   "alt": "A group taking part in a gym activity",
   "data": "24 February 2026",
@@ -160,7 +160,7 @@ var atividades = [
   "id": "welcome-weekend",
   "titulo": "Welcome Weekend",
   "descricao": "Meet neighbours, discover local groups, and celebrate new beginnings.",
-  "categoria": "Celebrations",
+  "categoria": "Community",
   "imagem": "activities/welcome-weekend.jpg",
   "alt": "People sitting together in a circle outdoors",
   "data": "3 December 2025",
@@ -172,7 +172,7 @@ var atividades = [
   "id": "posture-workshop",
   "titulo": "Posture Workshop",
   "descricao": "Practical guidance for moving comfortably throughout the day.",
-  "categoria": "Physical Stands",
+  "categoria": "Sustainability",
   "imagem": "activities/posture-workshop.jpg",
   "alt": "A participant throwing a ball during a sports activity",
   "data": "19 November 2025",
@@ -194,7 +194,7 @@ var atividades = [
  }
 ];
 
-var categorias = ["All","Sports","Culture","Celebrations","Physical Stands","Games"];
+var categorias = ["All","Sports","Culture","Community","Sustainability","Games"];
 
 var estatisticas = [{"valor": "10", "rotulo": "COUNTRIES", "descricao": "Schools and campuses within the Eunice network"}, {"valor": "25+", "rotulo": "Activities", "descricao": "Joint workshops, clubs & extracurricular events hosted"}, {"valor": "1,500+", "rotulo": "ACTIVE Students", "descricao": "Students participating across all initiatives"}];
 
@@ -230,7 +230,57 @@ var testemunhos = [
   "citacao": "EUNICE brings our European university community together through unique cultural and interactive initiatives that develop practical skills and lifelong global networks.",
   "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
   "estrelas": 5
- }
+ },
+ {
+  "nome": "Lukas Brandt",
+  "funcao": "PhD Candidate",
+  "instituicao": "University of Catabria",
+  "citacao": "The joint research seminars connected me with colleagues across Europe and opened collaborations I never expected",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Sofia Marchetti",
+  "funcao": "Student",
+  "instituicao": "University of Catania",
+  "citacao": "My mobility semester through EUNICE changed how I see learning, teamwork and living in another culture.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Dr. Anna Kowalczyk",
+  "funcao": "Senior Lecture",
+  "instituicao": "Poznań University of Technology",
+  "citacao": "Co-teaching with partner universities has enriched my classroom and brought real international perspectives to students.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Marie Dubois",
+  "funcao": "Programme Officer",
+  "instituicao": "Université Polytechnique Hauts-de-France",
+  "citacao": "EUNICE makes cooperation between our campuses feel natural, with shared goals and a genuinely open community.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Nikos Alexiou",
+  "funcao": "Volunteer Coordinator",
+  "instituicao": "University of the Peloponnese",
+  "citacao": "Watching volunteers from different countries work together on local projects is the best proof of what the alliance achieves.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+ {
+  "nome": "Jonas Virtanen",
+  "funcao": "Master's Student",
+  "instituicao": "University of Vaasa",
+  "citacao": "The Summer School gave me practical skills and friends from a dozen countries, all in just two weeks.",
+  "avatar": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBtYWxlJTIwcHJvZmVzc29yJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8fHx8MTc5MTkxMDA0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "estrelas": 5
+ },
+
+
 ];
 
 var atual = 0;
@@ -242,14 +292,29 @@ var funcao = document.getElementById("t-role");
 var instituicao = document.getElementById("t-inst");
 var caixaPontos = document.getElementById("t-dots");
 
-// criar os pontos
-for (var i = 0; i < testemunhos.length; i++) {
-  var ponto = document.createElement("button");
-  ponto.setAttribute("data-i", i);
-  ponto.onclick = function () {
-    mostrar(Number(this.getAttribute("data-i")));
+// criar os pontos (só se a caixa existir nesta página)
+// testemunhos: pontos, setas e primeiro (só na home)
+if (caixaPontos) {
+  // criar os pontos
+  for (var i = 0; i < testemunhos.length; i++) {
+    var ponto = document.createElement("button");
+    ponto.setAttribute("data-i", i);
+    ponto.onclick = function () {
+      mostrar(Number(this.getAttribute("data-i")));
+    };
+    caixaPontos.appendChild(ponto);
+  }
+
+  // setas
+  document.getElementById("t-prev").onclick = function () {
+    mostrar(atual - 1);
   };
-  caixaPontos.appendChild(ponto);
+  document.getElementById("t-next").onclick = function () {
+    mostrar(atual + 1);
+  };
+
+  // mostrar o primeiro
+  mostrar(0);
 }
 
 // mostrar um testemunho
@@ -272,15 +337,7 @@ function mostrar(n) {
 }
 
 // setas
-document.getElementById("t-prev").onclick = function () {
-  mostrar(atual - 1);
-};
-document.getElementById("t-next").onclick = function () {
-  mostrar(atual + 1);
-};
 
-// mostrar o primeiro
-mostrar(0);
 
 var publicacoes = {
  "youtube": [
@@ -594,8 +651,8 @@ function iniciarSocial() {
 
 // ---------- Activities: filtros (roda interativa + pílulas) e lista ----------
 var categoriaAtual = null;
-var categoriasRoda = ["Sports", "Culture", "Celebrations", "Physical Stands", "Games"];
-var coresRoda = { "Culture": "#88AEFF", "Celebrations": "#C897F4", "Sports": "#FF8379", "Physical Stands": "#71C966", "Games": "#E2C069" };
+var categoriasRoda = ["Sports", "Culture", "Community", "Sustainability", "Games"];
+var coresRoda = { "Culture": "#88AEFF", "Community": "#C897F4", "Sports": "#FF8379", "Sustainability": "#71C966", "Games": "#E2C069" };
 var rotacao = -90;
 var temporizador = null;
 var iconeTag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>';
@@ -619,8 +676,8 @@ function desenharRoda() {
     for (var i = 0; i < categoriasRoda.length; i++) {
         var cat = categoriasRoda[i];
         var p = ponto(i * 72, 117);
-        var texto = (cat === "Physical Stands")
-            ? '<tspan x="' + p.x + '" dy="-0.45em">Physical</tspan><tspan x="' + p.x + '" dy="1.15em">Stands</tspan>'
+        var texto = (cat === "Sustainability")
+            ? '<tspan x="' + p.x + '" dy="-0.45em">Sustainability</tspan><tspan x="' + p.x + '" dy="1.15em"></tspan>'
             : cat;
         html += '<g data-cat="' + cat + '" role="button" tabindex="0" aria-label="' + cat + '">' +
                 '<path d="' + caminhoSetor(i) + '" fill="' + coresRoda[cat] + '" stroke="#f4f2ed" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>' +
@@ -899,7 +956,7 @@ window.addEventListener("hashchange", function () {
 
 // Dados da Página Activities
 
-var categorias = ["All", "Sports", "Culture", "Celebrations", "Physical Stands", "Games"];
+var categorias = ["All", "Sports", "Culture", "Community", "Sustainability", "Games"];
 
 var atividades = [
     { 
@@ -942,7 +999,7 @@ var atividades = [
         id: "neighbourhood-picnic", 
         titulo: "Neighbourhood Picnic", 
         descricao: "Bring something to share and spend a relaxed afternoon together.", 
-        categoria: "Celebrations", 
+        categoria: "Community", 
         data: "30 May 2026", 
         local: "Poznań", 
         anfitriao: "PUT", 
@@ -954,7 +1011,7 @@ var atividades = [
         id: "balance-and-breathe", 
         titulo: "Balance & Breathe", 
         descricao: "A friendly outdoor session focused on mobility, balance, and breath.", 
-        categoria: "Physical Stands", 
+        categoria: "Sustainability", 
         data: "14 May 2026", 
         local: "Vaasa", 
         anfitriao: "UVA", 
@@ -990,7 +1047,7 @@ var atividades = [
         id: "open-air-cinema", 
         titulo: "Open-Air Cinema",
         descricao: "Settle in under the evening sky for a shared film night.", 
-        categoria: "Celebrations", 
+        categoria: "Community", 
         data: "10 April 2026", 
         local: "Split", 
         anfitriao: "UNIST", 
@@ -1014,7 +1071,7 @@ var atividades = [
         id: "yoga-in-the-park", 
         titulo: "Yoga in the Park", 
         descricao: "Gentle morning yoga for all levels, mats provided.", 
-        categoria: "Physical Stands", 
+        categoria: "Sustainability", 
         data: "25 March 2026", 
         local: "Porto", 
         anfitriao: "EUNICE Sports", 
@@ -1026,7 +1083,7 @@ var atividades = [
         id: "street-food-festival", 
         titulo: "Street Food Festival", 
         descricao: "Taste dishes from every EUNICE country in one afternoon.", 
-        categoria: "Celebrations", 
+        categoria: "Community", 
         data: "15 March 2026", 
         local: "Cottbus", 
         anfitriao: "BTU", 
@@ -1074,7 +1131,7 @@ var atividades = [
         id: "campus-orienteering", 
         titulo: "Campus Orienteering", 
         descricao: "Find the checkpoints around campus in the fastest time.", 
-        categoria: "Physical Stands", 
+        categoria: "Sustainability", 
         data: "28 January 2026", 
         local: "Vaasa", 
         anfitriao: "UVA", 
@@ -1086,7 +1143,7 @@ var atividades = [
         id: "winter-lights-party", 
         titulo: "Winter Lights Party", 
         descricao: "Celebrate the season with music, lights and hot drinks.", 
-        categoria: "Celebrations", 
+        categoria: "Community", 
         data: "15 January 2026", 
         local: "Cartagena", 
         anfitriao: "UPCT", 
@@ -1106,3 +1163,19 @@ document.addEventListener("DOMContentLoaded", function () {
         iniciarFiltros();
     }
 });
+
+// ===== Ana  ===== 
+// About: ligar o HTML aos ids que o carrossel social espera
+(function () {
+  var mapa = { "nets": "seletor", "posts": "pista", "p-prev": "seta-ant", "p-next": "seta-seg" };
+  for (var velho in mapa) {
+    var el = document.getElementById(velho);
+    if (el) { el.id = mapa[velho]; }
+  }
+  var social = document.getElementById("latest-social");
+  if (social && !document.getElementById("estado")) {
+    var estado = document.createElement("div");
+    estado.id = "estado";
+    social.appendChild(estado);
+  }
+})();
