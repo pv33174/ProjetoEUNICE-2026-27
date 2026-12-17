@@ -956,6 +956,8 @@ footer {
   margin: 0 auto;
   position: relative; 
   z-index: 2;           /* garante que o texto fica por cima */
+
+  overflow: hidden;     /* esconde a bicicleta fora da faixa */
 }
 
 .migalhas {
@@ -1000,6 +1002,16 @@ footer {
   z-index: 1;
   pointer-events: none;
   animation: atravessar 12s linear infinite;
+  will-change: transform;
+
+
+
+  outline: 3px solid red;       /* mostra se o elemento existe e onde está */
+  background: yellow;
+  animation: none !important;   /* tira a animação do caminho */
+  transform: none !important;
+
+  mix-blend-mode: screen;   /* o preto fica invisível sobre o cinzento */
 }
 
 @keyframes atravessar {
