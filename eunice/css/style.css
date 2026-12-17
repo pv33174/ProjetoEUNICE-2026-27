@@ -990,7 +990,7 @@ footer {
   color: #ffffff;
 }
 /* ---------- AnimaçãoBicicleta ---------- */
-/* ----------
+/* ----------   ---------- */
 .ciclista {
   position: absolute;
   bottom: 0;
@@ -1006,7 +1006,7 @@ footer {
   from { transform: translateX(100vw); }
   to   { transform: translateX(-100%); }
 }
----------- */
+
 /* ---------- Pesquisa (cabeçalho) ---------- */
 .pesquisa input {
   width: 320px;
