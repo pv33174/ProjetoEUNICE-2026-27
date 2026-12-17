@@ -1702,6 +1702,87 @@ footer {
     background: rgba(255, 255, 255, 0.1);
 }
 
+/* ----- "x" do campo de pesquisa ----- */
+.pesquisa-form input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 14px;
+    width: 14px;
+    cursor: pointer;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round'><path d='M5 5l14 14M19 5L5 19'/></svg>") center / contain no-repeat;
+    opacity: 0.7;
+}
+.pesquisa-form input[type="search"]::-webkit-search-cancel-button:hover {
+    opacity: 1;
+}
+
+/* ----- Painel de resultados ----- */
+.pesquisa-resultados {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;              /* mesma largura do campo (320px) */
+    max-height: 420px;
+    overflow-y: auto;
+    background: #ffffff;
+    color: #1e1e1e;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+.pesquisa-resultados[hidden] {
+    display: none;
+}
+
+.pesquisa-resultados .resultado {
+    display: block;
+    padding: 10px 16px;
+    color: inherit;
+    border-bottom: 1px solid #f0f0f0;
+}
+.pesquisa-resultados .resultado:last-child {
+    border-bottom: none;
+}
+.pesquisa-resultados .resultado:hover {
+    background: #f3f4f6;
+}
+
+.pesquisa-resultados .linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+.pesquisa-resultados .t {
+    font-size: 14px;
+    font-weight: 600;
+}
+.pesquisa-resultados .tipo {
+    flex-shrink: 0;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #2152b2;
+    background: #e5f0ff;
+    border-radius: 9999px;
+}
+.pesquisa-resultados .d {
+    display: block;
+    margin-top: 2px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.sem-pesquisa {
+    padding: 16px;
+    font-size: 14px;
+    color: #374151;
+}
+.sem-pesquisa p:last-child {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #6b7280;
+}
 
 
 
