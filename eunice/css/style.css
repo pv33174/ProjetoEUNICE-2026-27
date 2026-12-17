@@ -327,7 +327,8 @@ header {
   border-radius: 24px; 
   padding: 48px 70px 48px 70px; 
   text-align: left;
-  min-height: 200px; 
+  height: 370px;
+  overflow: hidden;
 }
 
 .t-card::after {
