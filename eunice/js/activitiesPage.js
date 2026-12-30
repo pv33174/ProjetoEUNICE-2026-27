@@ -1,206 +1,359 @@
-
-//DADOS DE CARDS PARA A PÁGINA ACTIVITIES
-
 // Dados da Página Activities
 
 var categorias = ["All", "Sports", "Culture", "Community", "Sustainability", "Games"];
 
 var atividades = [
-    { 
-        id: "international-summer-school", 
-        titulo: "International Summer School", 
-        descricao: "Two weeks of hands-on workshops focused on sustainable energy and design.", 
-        categoria: "Culture", 
-        data: "12–24 July 2026", 
-        local: "Porto", 
-        anfitriao: "University of Porto", 
-        imagem: "assets/atividade-01.jpg", 
-        alt: "Students working together in a workshop" 
-    },
-    
-    { 
-        id: "sunrise-running-club", 
-        titulo: "Sunrise Running Club", 
-        descricao: "Start the day with an easy-paced community run along the river.", 
-        categoria: "Sports", 
-        data: "12–24 July 2026", 
-        local: "Porto", 
-        anfitriao: "EUNICE Sports", 
-        imagem: "assets/atividade-02.jpg", 
-        alt: "Group of runners in a park" 
-    },
-
-    { 
-        id: "stories-in-motion", 
-        titulo: "Stories in Motion", 
-        descricao: "Explore local stories through movement, music, and creative expression.", 
-        categoria: "Culture", 
-        data: "18 June 2026", 
-        local: "Cottbus", 
-        anfitriao: "BTU", 
-        imagem: "assets/atividade-03.jpg", 
-        alt: "Dancers in colourful costumes" 
-    },
-
-    { 
-        id: "neighbourhood-picnic", 
-        titulo: "Neighbourhood Picnic", 
-        descricao: "Bring something to share and spend a relaxed afternoon together.", 
-        categoria: "Community", 
-        data: "30 May 2026", 
-        local: "Poznań", 
-        anfitriao: "PUT", 
-        imagem: "assets/atividade-04.jpg", 
-        alt: "People dancing around a maypole" 
-    },
-
-    { 
-        id: "balance-and-breathe", 
-        titulo: "Balance & Breathe", 
-        descricao: "A friendly outdoor session focused on mobility, balance, and breath.", 
-        categoria: "Sustainability", 
-        data: "14 May 2026", 
-        local: "Vaasa", 
-        anfitriao: "UVA", 
-        imagem: "assets/atividade-05.jpg", 
-        alt: "Outdoor mobility session" 
-    },
-
-    { 
-        id: "croquet-on-the-lawn", 
-        titulo: "Croquet on the Lawn", 
-        descricao: "Learn the basics, form a team, and enjoy a classic garden game.", 
-        categoria: "Games", 
-        data: "27 April 2026", 
-        local: "Porto", 
-        anfitriao: "University of Porto", 
-        imagem: "assets/atividade-06.jpg",
-        alt: "People playing croquet" 
-    },
-
-    { 
-        id: "community-frisbee", 
-        titulo: "Community Frisbee", 
-        descricao: "A social, no-pressure match open to every level.", 
-        categoria: "Sports", 
-        data: "20 April 2026", 
-        local: "Mons", 
-        anfitriao: "UMONS", 
-        imagem: "assets/atividade-07.jpg", 
-        alt: "Frisbee match" 
-    },
-
-    { 
-        id: "open-air-cinema", 
-        titulo: "Open-Air Cinema",
-        descricao: "Settle in under the evening sky for a shared film night.", 
-        categoria: "Community", 
-        data: "10 April 2026", 
-        local: "Split", 
-        anfitriao: "UNIST", 
-        imagem: "assets/atividade-08.jpg", 
-        alt: "Open-air cinema at night" 
-    },
-
-    { 
-        id: "board-game-night", 
-        titulo: "Board Game Night", 
-        descricao: "Meet new people over classic and modern board games.", 
-        categoria: "Games", 
-        data: "2 April 2026", 
-        local: "Cartagena", 
-        anfitriao: "UPCT", 
-        imagem: "assets/atividade-09.jpg", 
-        alt: "Board games on a table" 
-    },
-
-    { 
-        id: "yoga-in-the-park", 
-        titulo: "Yoga in the Park", 
-        descricao: "Gentle morning yoga for all levels, mats provided.", 
-        categoria: "Sustainability", 
-        data: "25 March 2026", 
-        local: "Porto", 
-        anfitriao: "EUNICE Sports", 
-        imagem: "assets/atividade-10.jpg", 
-        alt: "Yoga session outdoors" 
-    },
-
-    { 
-        id: "street-food-festival", 
-        titulo: "Street Food Festival", 
-        descricao: "Taste dishes from every EUNICE country in one afternoon.", 
-        categoria: "Community", 
-        data: "15 March 2026", 
-        local: "Cottbus", 
-        anfitriao: "BTU", 
-        imagem: "assets/atividade-11.jpg", 
-        alt: "Food stalls" 
-    },
-
-    { 
-        id: "football-tournament", 
-        titulo: "Football Tournament", 
-        descricao: "Mixed international teams compete in a friendly tournament.", 
-        categoria: "Sports", 
-        data: "1 March 2026", 
-        local: "Poznań", 
-        anfitriao: "PUT", 
-        imagem: "assets/atividade-12.jpg", 
-        alt: "Football match"
-    },
-
-    { 
-        id: "photo-walk", 
-        titulo: "Photo Walk", 
-        descricao: "Capture the city through the lens with fellow students.", 
-        categoria: "Culture", 
-        data: "20 February 2026", 
-        local: "Split", 
-        anfitriao: "UNIST", 
-        imagem: "assets/atividade-13.jpg", 
-        alt: "Students taking photos" 
-    },
-
-    { 
-        id: "chess-open", 
-        titulo: "Chess Open", 
-        descricao: "A relaxed chess tournament for beginners and experts.", 
-        categoria: "Games", 
-        data: "10 February 2026", 
-        local: "Mons", 
-        anfitriao: "UMONS", 
-        imagem: "assets/atividade-14.jpg", 
-        alt: "Chess boards" 
+    {
+        id: "international-day-of-people-with-disabilities-2026",
+        titulo: "International Day of People with Disabilities 2026",
+        descricao: "This day was marked by three on-site events held at different EUNICE universities. They featured awareness-raising sessions and activities focused on disability, accessibility and inclusion. The initiative encouraged reflection and greater understanding of the challenges faced by people with disabilities, highlighting the importance of inclusive university communities.",
+        categoria: "Community",
+        keyCompetences: ["Global intercultural competence", "Communication"],
+        data: "December 2026",
+        local: "Multiple campuses",
+        anfitriao: "UPV, UMONS and UNICT",
+        thumbnail: "assets/2026_dezembro_InternationalDayOfPeopleWithDisabilities1.jpg",
+        alt: "International Day of People with Disabilities 2026"
     },
 
     {
-        id: "campus-orienteering", 
-        titulo: "Campus Orienteering", 
-        descricao: "Find the checkpoints around campus in the fastest time.", 
-        categoria: "Sustainability", 
-        data: "28 January 2026", 
-        local: "Vaasa", 
-        anfitriao: "UVA", 
-        imagem: "assets/atividade-15.jpg", 
-        alt: "Orienteering map" 
+        id: "eunice-x-next-festival-2026",
+        titulo: "EUNICE x NEXT Festival 2026",
+        descricao: "The EUNICE x NEXT Festival programme took place in Valenciennes, France, from 19 to 26 November 2026, as part of an international arts festival. Students engaged in performances, workshops, cultural activities and exchanges with professionals and students from across Europe. The programme promoted cultural discovery, creativity and intercultural exchange.",
+        categoria: "Culture",
+        keyCompetences: ["Global intercultural competence", "Teamworking"],
+        data: "19–26 November 2026",
+        local: "Valenciennes",
+        anfitriao: "UPHF",
+        thumbnail: "assets/2026_novembro_NextFestival1.jpg",
+        alt: "EUNICE x NEXT Festival 2026"
     },
 
-    { 
-        id: "winter-lights-party", 
-        titulo: "Winter Lights Party", 
-        descricao: "Celebrate the season with music, lights and hot drinks.", 
-        categoria: "Community", 
-        data: "15 January 2026", 
-        local: "Cartagena", 
-        anfitriao: "UPCT", 
-        imagem: "assets/atividade-16.jpg", 
-        alt: "Winter lights" 
-    }    
+    {
+        id: "alliance-games-2026",
+        titulo: "Alliance Games 2026",
+        descricao: "The EUNICE Alliance Games 2026 brought together more than 100 students from the ten EUNICE universities in Santander, Spain. The four-day programme included sports competitions, cultural activities and social events. It promoted inclusion, respect, fair play and teamwork, while strengthening friendship and a sense of belonging.",
+        categoria: "Sports",
+        keyCompetences: ["Global intercultural competence", "Teamworking"],
+        data: "October 2026",
+        local: "Santander",
+        anfitriao: "UC",
+        thumbnail: "assets/2026_outubro_AllianceGames1.jpg",
+        alt: "Alliance Games 2026"
+    },
+
+    {
+        id: "world-food-day-2026",
+        titulo: "World Food Day 2026",
+        descricao: "The World Food Day initiative celebrated the diversity of food traditions by showcasing ingredients and dishes from different countries. Participants were encouraged to discover new flavours. The activity promoted cultural exchange and highlighted the role of food in bringing people and cultures together.",
+        categoria: "Culture",
+        keyCompetences: ["Global intercultural competence", "Communication"],
+        data: "October 2026",
+        local: "",
+        anfitriao: "UNICT",
+        thumbnail: "assets/2026_outubro_WorldFoodDay1.jpg",
+        alt: "World Food Day 2026"
+    },
+
+    {
+        id: "week-of-languages-2026",
+        titulo: "Week of Languages 2026",
+        descricao: "The EUNICE Language Festival 2026, themed On the Move, offered a week of online and on-site activities celebrating linguistic and cultural diversity. The programme featured workshops, games, language cafés and creative activities. It promoted language learning, intercultural dialogue and interaction among students from different universities.",
+        categoria: "Community",
+        keyCompetences: ["Global intercultural competence", "Communication"],
+        data: "October 2026",
+        local: "Online & on-site",
+        anfitriao: "BTU and UMONS",
+        thumbnail: "assets/2026_outubro_WeekOfLanguages1.jpg",
+        alt: "Week of Languages 2026"
+    },
+
+    {
+        id: "volunteering-camp-sustainable-and-inclusive-societies-2026",
+        titulo: "Volunteering Camp: Sustainable and Inclusive Societies 2026",
+        descricao: "The Sustainable and Inclusive Societies for a Better Future camp brought together students from different EUNICE universities for volunteering activities focused on sustainability, inclusion and community engagement. Through collaboration and intercultural exchange, participants contributed to local communities, developed their sense of social responsibility and strengthened connections across the alliance.",
+        categoria: "Sustainability",
+        keyCompetences: ["Global intercultural competence", "Self-management"],
+        data: "July 2026",
+        local: "",
+        anfitriao: "UoP",
+        thumbnail: "assets/2026_julho_VolunteeringCamp_SustainableAndInclusiveSocieties1.jpg",
+        alt: "Volunteering Camp: Sustainable and Inclusive Societies 2026"
+    },
+
+    {
+        id: "volunteering-camp-green-makers-2026",
+        titulo: "Volunteering Camp: Green Makers 2026",
+        descricao: "The Green Makers Camp brought together 18 students from across the EUNICE alliance. Participants embarked on a hands-on experience centred on three themes: sustainability, heritage and community.",
+        categoria: "Sustainability",
+        keyCompetences: ["Global intercultural competence", "Self-management"],
+        data: "July 2026",
+        local: "",
+        anfitriao: "UMONS and UPHF",
+        thumbnail: "assets/2026_julho_VolunteeringCamp_GreenMakes1.jpg",
+        alt: "Volunteering Camp: Green Makers 2026"
+    },
+
+    {
+        id: "eunice-playlist-2026",
+        titulo: "EUNICE Playlist 2026",
+        descricao: "EUNICE Playlist invited the university community to celebrate European Music Day through a shared playlist. Each partner university contributed selected songs. The initiative showcased Europe's cultural and linguistic diversity, encouraging participants to discover new artists, musical traditions and the identities of EUNICE countries.",
+        categoria: "Culture",
+        keyCompetences: ["Technical competence", "Digital competence"],
+        data: "June 2026",
+        local: "",
+        anfitriao: "All EUNICE universities",
+        thumbnail: "assets/2026_junho_EUNICEPlaylist1.jpg",
+        alt: "EUNICE Playlist 2026"
+    },
+
+    {
+        id: "eunice-running-day-2026",
+        titulo: "EUNICE Running Day 2026",
+        descricao: "EUNICE Running Day 2026 invited students and staff across the alliance to take part in walking and running challenges. The initiative encouraged participants to get active. It promoted wellbeing, healthy lifestyles and community spirit.",
+        categoria: "Sports",
+        keyCompetences: ["Digital competence", "Self-management"],
+        data: "June 2026",
+        local: "",
+        anfitriao: "All EUNICE universities",
+        thumbnail: "assets/2026_junho_EUNICERunningDay1.jpg",
+        alt: "EUNICE Running Day 2026"
+    },
+
+    {
+        id: "palio-dateneo-2026",
+        titulo: "Palio d'Ateneo 2026",
+        descricao: "Palio d'Ateneo 2026 brought EUNICE students from across the alliance to Catania. The three-day programme combined sport, cultural exchange and community-building. Through these shared experiences, the event strengthened European friendships.",
+        categoria: "Sports",
+        keyCompetences: ["Global intercultural competence", "Teamworking"],
+        data: "May 2026",
+        local: "Catania",
+        anfitriao: "UNICT",
+        thumbnail: "assets/2026_maio_Palio1.jpg",
+        alt: "Palio d'Ateneo 2026"
+    },
+
+    {
+        id: "eunice-odyssey-escape-room-2026",
+        titulo: "EUNICE Odyssey: Escape Room 2026",
+        descricao: "EUNICE Odyssey 2026 was a virtual escape room that took participants on a time-travel adventure across the ten EUNICE countries. A complementary on-campus activity was also organised at the University of Cantabria. Together, they encouraged engagement with European culture, history and values.",
+        categoria: "Games",
+        keyCompetences: ["Problem solving", "Cognitive flexibility"],
+        data: "May 2026",
+        local: "Online",
+        anfitriao: "UC",
+        thumbnail: "assets/2026_maio_EUNICEOdyssey_EscapeRoom1.jpg",
+        alt: "EUNICE Odyssey: Escape Room 2026"
+    },
+
+    {
+        id: "celebration-of-earth-day-2026",
+        titulo: "Celebration of Earth Day 2026",
+        descricao: "Earth Day 2026 highlighted EUNICE's commitment to sustainability. Students and staff were encouraged to reflect on current environmental challenges. The initiative also promoted responsible action towards a greener future.",
+        categoria: "Sustainability",
+        keyCompetences: ["Technical competence", "Teamworking"],
+        data: "April 2026",
+        local: "",
+        anfitriao: "UPV and UC",
+        thumbnail: "assets/2026_abril_CelebrationOfEarthDay1.jpg",
+        alt: "Celebration of Earth Day 2026"
+    },
+
+    {
+        id: "football-tournament-2026",
+        titulo: "Football Tournament 2026",
+        descricao: "The 2026 Football Tournament had a strong international dimension, with two teams from the EUNICE alliance taking part. These teams brought together students from several institutions: Université Polytechnique Hauts-de-France (France), University of Cantabria (Spain), Poznan University of Technology (Poland) and Polytechnic University of Viseu (Portugal).",
+        categoria: "Sports",
+        keyCompetences: ["Global intercultural competence", "Teamworking"],
+        data: "March 2026",
+        local: "",
+        anfitriao: "UMONS",
+        thumbnail: "assets/2026_março_FootballTournament1.jpg",
+        alt: "Football Tournament 2026"
+    },
+
+    {
+        id: "international-womens-day-wall-of-femme-2026",
+        titulo: "International Women's Day: Wall of Femme 2026",
+        descricao: "International Women's Day 2026 celebrated ten inspiring EUNICE students. The initiative highlighted their achievements, resilience and ambitions. It also promoted gender equality and the empowerment of future generations.",
+        categoria: "Community",
+        keyCompetences: ["Global intercultural competence", "Self-management"],
+        data: "March 2026",
+        local: "",
+        anfitriao: "All EUNICE universities",
+        thumbnail: "assets/2026_março_InternationalWomensDay_WallOfFemme1.jpg",
+        alt: "International Women's Day: Wall of Femme 2026"
+    },
+
+    {
+        id: "alliance-games-2025",
+        titulo: "Alliance Games 2025",
+        descricao: "The EUNICE Alliance Games 2025 brought students to Viseu, Portugal, for five days of sport and culture. The programme featured volleyball, basketball and cultural activities. The event fostered teamwork, friendship, intercultural exchange and European spirit.",
+        categoria: "Sports",
+        keyCompetences: ["Global intercultural competence", "Teamworking"],
+        data: "November 2025",
+        local: "Viseu",
+        anfitriao: "UPV and UoP",
+        thumbnail: "assets/2025_novembro_AllianceGames1.jpg",
+        alt: "Alliance Games 2025"
+    },
+
+    {
+        id: "day-of-languages-2025",
+        titulo: "Day of Languages 2025",
+        descricao: "EUNICE Day of Languages 2025 celebrated Europe's linguistic diversity. The programme included interactive activities, language taster sessions and cultural events. Participants were encouraged to explore different languages and strengthen their intercultural understanding.",
+        categoria: "Community",
+        keyCompetences: ["Global intercultural competence", "Communication"],
+        data: "October 2025",
+        local: "",
+        anfitriao: "All EUNICE universities",
+        thumbnail: "assets/2025_outubro_DayOfLanguages1.jpg",
+        alt: "Day of Languages 2025"
+    },
+
+    {
+        id: "volunteering-camp-2025",
+        titulo: "Volunteering Camp 2025",
+        descricao: "EUNICE's first Volunteering Camp brought students to Viseu, Portugal, to work on biodiversity and environmental sustainability. The programme included fieldwork, workshops and intercultural exchange. Through these activities, participants explored risk management and conservation challenges.",
+        categoria: "Sustainability",
+        keyCompetences: ["Global intercultural competence", "Self-management"],
+        data: "July 2025",
+        local: "Viseu",
+        anfitriao: "UPV, KAU and UoP",
+        thumbnail: "assets/2025_julho_VolunteeringCamp1.jpg",
+        alt: "Volunteering Camp 2025"
+    },
+
+    {
+        id: "eunice-music-concert-2025",
+        titulo: "EUNICE Music Concert 2025",
+        descricao: "The EUNICE Music Concert was a cultural and musical gathering that brought together Portuguese and Polish traditions through music, dance and jazz. The event celebrated cultural diversity and encouraged intercultural exchange. Through the universal language of music, it strengthened connections between EUNICE university communities.",
+        categoria: "Culture",
+        keyCompetences: ["Global intercultural competence", "Communication"],
+        data: "May 2025",
+        local: "",
+        anfitriao: "PUT",
+        thumbnail: "assets/2025_maio_EUNICEMusicConcert1.jpg",
+        alt: "EUNICE Music Concert 2025"
+    },
+
+    {
+        id: "palio-dateneo-2025",
+        titulo: "Palio d'Ateneo 2025",
+        descricao: "Palio d'Ateneo 2025 brought EUNICE students to Catania, Sicily, for three days of sporting competitions. Participants competed alongside Italian students in an international university setting. The event promoted teamwork, intercultural exchange and engagement across universities.",
+        categoria: "Sports",
+        keyCompetences: ["Global intercultural competence", "Teamworking"],
+        data: "May 2025",
+        local: "Catania",
+        anfitriao: "UNICT",
+        thumbnail: "assets/2025_maio_Palio1.jpg",
+        alt: "Palio d'Ateneo 2025"
+    },
+
+    {
+        id: "eunice-on-route-escape-room-2025",
+        titulo: "EUNICE On Route: Escape Room 2025",
+        descricao: "EUNICE On Route was a virtual escape room celebrating Europe Day 2025. Participants travelled through EUNICE countries, solving puzzles and answering cultural questions along the way. The challenge allowed them to earn a personalised EUNICE passport.",
+        categoria: "Games",
+        keyCompetences: ["Problem solving", "Cognitive flexibility"],
+        data: "May 2025",
+        local: "Online",
+        anfitriao: "UC",
+        thumbnail: "assets/2025_maio_EUNICEOnRoute_EscapeRoom1.jpg",
+        alt: "EUNICE On Route: Escape Room 2025"
+    },
+
+    {
+        id: "e-chess-tournament-2025",
+        titulo: "E-Chess Tournament 2025",
+        descricao: "The E-Chess Tournament 2025 gathered over 70 students, PhD candidates and staff from EUNICE universities in an online competition. Held as part of the European Month celebrations, it promoted strategic thinking and sportsmanship. The tournament also encouraged intercultural exchange and European cooperation.",
+        categoria: "Games",
+        keyCompetences: ["Problem solving", "Digital competence"],
+        data: "May 2025",
+        local: "Online",
+        anfitriao: "PUT",
+        thumbnail: "assets/2025_maio_E-ChessTournament1.jpg",
+        alt: "E-Chess Tournament 2025"
+    },
+
+    {
+        id: "wall-of-femme-2025",
+        titulo: "Wall of Femme 2025",
+        descricao: "Wall of Femme 2025 celebrated International Women's Day by highlighting inspiring women from across the EUNICE alliance. The initiative showcased their academic journeys and achievements. It also shared their advice, with the aim of encouraging future generations.",
+        categoria: "Community",
+        keyCompetences: ["Global intercultural competence", "Communication"],
+        data: "March 2025",
+        local: "",
+        anfitriao: "All EUNICE universities",
+        thumbnail: "assets/2025_março_WallOfFemme1.jpg",
+        alt: "Wall of Femme 2025"
+    },
+
+    {
+        id: "alliance-games-2024",
+        titulo: "Alliance Games 2024",
+        descricao: "The EUNICE Alliance Games 2024 brought together more than 80 students from partner universities in Valenciennes, France. The programme combined mixed volleyball and basketball tournaments with cultural activities. The event encouraged international exchange and created opportunities to strengthen connections across the alliance.",
+        categoria: "Sports",
+        keyCompetences: ["Global intercultural competence", "Teamworking"],
+        data: "October 2024",
+        local: "Valenciennes",
+        anfitriao: "UPHF",
+        thumbnail: "assets/2024_outubro_AllianceGames1.jpg",
+        alt: "Alliance Games 2024"
+    },
+
+    {
+        id: "virtual-escape-room-2024",
+        titulo: "Virtual Escape Room 2024",
+        descricao: "Code Europa: The Disruptor Dilemma was a virtual escape room created to celebrate Europe Day and encourage engagement with the European Elections. Players became intelligence agents tasked with protecting Europe, solving puzzles and uncovering clues. Along the way, they learned about EU institutions, democratic participation and key European challenges.",
+        categoria: "Games",
+        keyCompetences: ["Problem solving", "Cognitive flexibility"],
+        data: "May 2024",
+        local: "Online",
+        anfitriao: "UC",
+        thumbnail: "assets/2024_maio_VirtualEscapeRoom1.jpg",
+        alt: "Virtual Escape Room 2024"
+    },
+
+    {
+        id: "e-chess-tournament-2023",
+        titulo: "E-Chess Tournament 2023",
+        descricao: "The EUNICE E-Chess Tournament was an online competition held during EUNICE Weeks 2023, bringing together students and staff from partner universities. Organised by the University of Mons, it followed a Swiss-format system. The tournament fostered friendly competition, intercultural exchange and community engagement.",
+        categoria: "Games",
+        keyCompetences: ["Problem solving", "Digital competence"],
+        data: "November 2023",
+        local: "Online",
+        anfitriao: "PUT",
+        thumbnail: "assets/2023_novembro_E-ChessTournament1.jpg",
+        alt: "E-Chess Tournament 2023"
+    },
+
+    {
+        id: "eunice-week-2023",
+        titulo: "EUNICE Week 2023",
+        descricao: "EUNICE Week was a Europe-wide festival organised by the EUNICE alliance, bringing together students and university communities through cultural, academic and sporting activities. The programme promoted European identity, multilingualism, intercultural understanding and mobility. It also fostered international collaboration and the development of global skills across partner universities.",
+        categoria: "Community",
+        keyCompetences: ["Global intercultural competence", "Communication"],
+        data: "November 2023",
+        local: "Across Europe",
+        anfitriao: "All EUNICE universities",
+        thumbnail: "assets/2023_novembro_EUNICEWeek1.jpg",
+        alt: "EUNICE Week 2023"
+    },
+
+    {
+        id: "alliance-games-volleyball-tournament-2023",
+        titulo: "Alliance Games: Volleyball Tournament 2023",
+        descricao: "This international mixed volleyball tournament took place at Poznan University of Technology, in Poland. Teams from EUNICE universities travelled there to represent their institutions in competition. The event was an opportunity to showcase sporting excellence on an international stage.",
+        categoria: "Sports",
+        keyCompetences: ["Global intercultural competence", "Teamworking"],
+        data: "October 2023",
+        local: "Poznań",
+        anfitriao: "PUT",
+        thumbnail: "assets/2023_outubro_AllianceGames1.jpg",
+        alt: "Alliance Games: Volleyball Tournament 2023"
+    }
 ];
-
-
-
 
 
 // ---------- Activities: filtros (roda interativa + pílulas) e lista ----------
@@ -210,6 +363,15 @@ var coresRoda = { "Culture": "#88AEFF", "Community": "#C897F4", "Sports": "#FF83
 var rotacao = -90;
 var temporizador = null;
 var iconeTag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>';
+
+// Cria as tags das key competences de uma atividade
+function tagsCompetencias(a, classe) {
+    var html = "";
+    for (var i = 0; i < a.keyCompetences.length; i++) {
+        html += '<span class="' + classe + ' competencia">' + a.keyCompetences[i] + '</span>';
+    }
+    return html;
+}
 
 function ponto(angulo, raio) {
     var rad = (angulo - 90) * Math.PI / 180;
@@ -327,10 +489,11 @@ function mostrarAtividades() {
     var html = "";
     for (var j = 0; j < lista.length; j++) {
         var a = lista[j];
-        html += '<a class="cartao-atividade" href="activity.html#' + a.id + '" aria-label="View activity: ' + a.titulo + '"><div class="dentro">' +
-            '<div class="texto"><h3>' + a.titulo + '</h3><p>' + a.descricao + '</p>' +
-            '<span class="tag">' + iconeTag + a.categoria + '</span><strong>' + a.data + '</strong></div>' +
-            '<div class="foto"><img src="' + a.imagem + '" alt="' + a.alt + '" loading="lazy"></div></div></a>';
+        html += '<a class="cartao-atividade" href="activity.html#' + a.id + '" aria-label="View activity: ' + a.titulo + '">' +
+            '<div class="foto"><img src="' + a.thumbnail + '" alt="' + a.alt + '" loading="lazy"></div>' +
+            '<div class="texto"><h3>' + a.titulo + '</h3>' +
+            '<span class="tag"><i style="background-color: ' + coresRoda[a.categoria] + '"></i>' + a.categoria + '</span>' +
+            '<div class="competencias">' + tagsCompetencias(a, "chip") + '</div></div></a>';
     }
     var caixa = document.getElementById("lista-atividades");
     if (lista.length > 0) {
@@ -390,9 +553,10 @@ function mostrarDetalhe() {
     document.getElementById("migalha").innerHTML = a.titulo;
     document.getElementById("meta").innerHTML =
         '<span><img src="' + detalheImgs + '875e5.svg" alt="">' + a.data + '</span>' +
-        '<span><img src="' + detalheImgs + '7577d.svg" alt="">' + a.local + '</span>' +
+        (a.local ? '<span><img src="' + detalheImgs + '7577d.svg" alt="">' + a.local + '</span>' : '') +
         '<span class="organizado"><img src="' + detalheImgs + '38765.svg" alt=""><span>Organized by</span><span>' + a.anfitriao + '</span></span>' +
-        '<span class="etiqueta">' + a.categoria + '</span>';
+        '<span class="etiqueta">' + a.categoria + '</span>' +
+        tagsCompetencias(a, "etiqueta");
 
     var galeria = "";
     for (var g = 0; g < 7; g++) {
@@ -401,23 +565,22 @@ function mostrarDetalhe() {
             src = detalheImgs + galeriaSummer[g].src; alt = galeriaSummer[g].alt; legenda = galeriaSummer[g].legenda;
         } else {
             var outra = atividades[(pos + g) % n];
-            src = outra.imagem; alt = outra.alt; legenda = (g === 0) ? "Main Event" : "";
+            src = outra.thumbnail; alt = outra.alt; legenda = (g === 0) ? "Main Event" : "";
         }
         galeria += '<figure><img src="' + src + '" alt="' + alt + '">' + (legenda ? '<figcaption>' + legenda + '</figcaption>' : '') + '</figure>';
     }
     document.getElementById("galeria").innerHTML = galeria;
 
-    var intro = summer ? textoSummerSchool[0] : a.anfitriao + " welcomed the EUNICE community to " + a.titulo + " in " + a.local + ". " + a.descricao;
-    var segundo = summer ? textoSummerSchool[1] : a.destaque + " The programme created space for participants from across the alliance to exchange ideas, build new connections, and learn from the local community.";
-    document.getElementById("intro").innerHTML = "<p>" + intro + "</p><p>" + segundo + "</p>";
+    var texto = summer ? "<p>" + textoSummerSchool[0] + "</p><p>" + textoSummerSchool[1] + "</p>" : "<p>" + a.descricao + "</p>";
+    document.getElementById("intro").innerHTML = texto;
 
     var rel = "";
     for (var r = 1; r <= 3; r++) {
         var o = atividades[(pos + r) % n];
-        var imagem = summer ? detalheImgs + relacionadasSummer[r - 1] : o.imagem;
-        rel += '<a class="cartao-rel" href="activity.html#' + o.id + '" aria-label="View activity: ' + o.titulo + '"><div class="topo-img"><img src="' + imagem + '" alt="' + o.alt + '"></div>' +
+        var thumbnail = summer ? detalheImgs + relacionadasSummer[r - 1] : o.thumbnail;
+        rel += '<a class="cartao-rel" href="activity.html#' + o.id + '" aria-label="View activity: ' + o.titulo + '"><div class="topo-img"><img src="' + thumbnail + '" alt="' + o.alt + '"></div>' +
             '<div class="corpo"><span class="cat">' + o.categoria + '</span><h3>' + o.titulo + '</h3><p>' + o.descricao + '</p>' +
-            '<span class="ver">View activity <img src="' + detalheImgs + '1596f.svg" alt=""></span><span class="data">' + o.data + '</span></div></a>';
+            '<span class="ver">View <img src="' + detalheImgs + '1596f.svg" alt=""></span><span class="data">' + o.data + '</span></div></a>';
     }
     document.getElementById("relacionadas").innerHTML = rel;
     window.scrollTo(0, 0);
