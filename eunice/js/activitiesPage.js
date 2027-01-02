@@ -13,7 +13,10 @@ var atividades = [
         local: "Multiple campuses",
         anfitriao: "UPV, UMONS and UNICT",
         thumbnail: "assets/2026_dezembro_InternationalDayOfPeopleWithDisabilities1.jpg",
-        alt: "International Day of People with Disabilities 2026"
+        alt: "International Day of People with Disabilities 2026",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament1.webp", alt: "Volleyball Tournament 2023, photo 1" }
+		]
     },
 
     {
@@ -26,7 +29,10 @@ var atividades = [
         local: "Valenciennes",
         anfitriao: "UPHF",
         thumbnail: "assets/2026_novembro_NextFestival1.jpg",
-        alt: "EUNICE x NEXT Festival 2026"
+        alt: "EUNICE x NEXT Festival 2026",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament1.webp", alt: "Volleyball Tournament 2023, photo 1" }
+		]
     },
 
     {
@@ -39,7 +45,10 @@ var atividades = [
         local: "Santander",
         anfitriao: "UC",
         thumbnail: "assets/2026_outubro_AllianceGames1.jpg",
-        alt: "Alliance Games 2026"
+        alt: "Alliance Games 2026",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament1.webp", alt: "Volleyball Tournament 2023, photo 1" }
+		]
     },
 
     {
@@ -52,7 +61,10 @@ var atividades = [
         local: "",
         anfitriao: "UNICT",
         thumbnail: "assets/2026_outubro_WorldFoodDay1.jpg",
-        alt: "World Food Day 2026"
+        alt: "World Food Day 2026",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament1.webp", alt: "Volleyball Tournament 2023, photo 1" }
+		]
     },
 
     {
@@ -65,7 +77,10 @@ var atividades = [
         local: "Online & on-site",
         anfitriao: "BTU and UMONS",
         thumbnail: "assets/2026_outubro_WeekOfLanguages1.jpg",
-        alt: "Week of Languages 2026"
+        alt: "Week of Languages 2026",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament1.webp", alt: "Volleyball Tournament 2023, photo 1" }
+		]
     },
 
     {
@@ -77,8 +92,15 @@ var atividades = [
         data: "July 2026",
         local: "",
         anfitriao: "UoP",
-        thumbnail: "assets/2026_julho_VolunteeringCamp_SustainableAndInclusiveSocieties1.jpg",
-        alt: "Volunteering Camp: Sustainable and Inclusive Societies 2026"
+        thumbnail: "assets/thumbnails/2026_julho_VolunteeringCampInclusiveSocieties_thumb.webp",
+        alt: "Group gathered among trees behind artwork made from branches, leaves and flowers on the ground",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_InclusiveSocieties/2026_julho_VolunteeringCampInclusiveSocieties1.webp", alt: "Volunteering Camp: Sustainable and Inclusive Societies 2026, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_InclusiveSocieties/2026_julho_VolunteeringCampInclusiveSocieties2.webp", alt: "Volunteering Camp: Sustainable and Inclusive Societies 2026, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_InclusiveSocieties/2026_julho_VolunteeringCampInclusiveSocieties3.webp", alt: "Volunteering Camp: Sustainable and Inclusive Societies 2026, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_InclusiveSocieties/2026_julho_VolunteeringCampInclusiveSocieties4.webp", alt: "Volunteering Camp: Sustainable and Inclusive Societies 2026, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_InclusiveSocieties/2026_julho_VolunteeringCampInclusiveSocieties5.webp", alt: "Volunteering Camp: Sustainable and Inclusive Societies 2026, photo 5" }
+		]
     },
 
     {
@@ -90,8 +112,20 @@ var atividades = [
         data: "July 2026",
         local: "",
         anfitriao: "UMONS and UPHF",
-        thumbnail: "assets/2026_julho_VolunteeringCamp_GreenMakes1.jpg",
-        alt: "Volunteering Camp: Green Makers 2026"
+        thumbnail: "assets/thumbnails/2026_julho_VolunteeringCampGreenMakers_thumb.webp",
+        alt: "Volunteers gathered outdoors in a green field, some reading handouts beside a gazebo",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers1.webp", alt: "Green Makers Camp 2026, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers2.webp", alt: "Green Makers Camp 2026, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers3.webp", alt: "Green Makers Camp 2026, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers4.webp", alt: "Green Makers Camp 2026, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers5.webp", alt: "Green Makers Camp 2026, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers6.webp", alt: "Volunteers gathered outdoors in a green field, some reading handouts beside a gazebo, photo 6" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers7.webp", alt: "Green Makers Camp 2026, photo 7" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers8.webp", alt: "Green Makers Camp 2026, photo 8" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_VolunteeringCamp_GreenMakers/2026_julho_VolunteeringCampGreenMakers9.webp", alt: "Green Makers Camp 2026, photo 9" }
+
+		]
     },
 
     {
@@ -103,8 +137,16 @@ var atividades = [
         data: "June 2026",
         local: "",
         anfitriao: "All EUNICE universities",
-        thumbnail: "assets/2026_junho_EUNICEPlaylist1.jpg",
-        alt: "EUNICE Playlist 2026"
+        thumbnail: "assets/thumbnails/2026_junho_EUNICEPlaylist_thumb.webp",
+        alt: "Choir in black and red performing on stage, led by a conductor",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEPlaylist/2026_junho_EUNICEPlaylist1.webp", alt: "EUNICE Playlist 2026, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEPlaylist/2026_junho_EUNICEPlaylist2.webp", alt: "Choir in black and red performing on stage, led by a conductor, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEPlaylist/2026_junho_EUNICEPlaylist3.webp", alt: "EUNICE Playlist 2026, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEPlaylist/2026_junho_EUNICEPlaylist4.webp", alt: "EUNICE Playlist 2026, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEPlaylist/2026_junho_EUNICEPlaylist5.webp", alt: "EUNICE Playlist 2026, photo 5" }
+
+		]
     },
 
     {
@@ -116,8 +158,18 @@ var atividades = [
         data: "June 2026",
         local: "",
         anfitriao: "All EUNICE universities",
-        thumbnail: "assets/2026_junho_EUNICERunningDay1.jpg",
-        alt: "EUNICE Running Day 2026"
+        thumbnail: "assets/thumbnails/2026_junho_EUNICERunningDay_thumb.webp",
+        alt: "Three women running together along a path surrounded by trees",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_RunningDay/2026_junho_EUNICERunningDay1.webp", alt: "EUNICE Running Day 2026, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_RunningDay/2026_junho_EUNICERunningDay2.webp", alt: "EUNICE Running Day 2026, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_RunningDay/2026_junho_EUNICERunningDay3.webp", alt: "Three women running together along a path surrounded by trees, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_RunningDay/2026_junho_EUNICERunningDay4.webp", alt: "EUNICE Running Day 2026, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_RunningDay/2026_junho_EUNICERunningDay5.webp", alt: "EUNICE Running Day 2026, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_RunningDay/2026_junho_EUNICERunningDay6.webp", alt: "EUNICE Running Day 2026, photo 6" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_RunningDay/2026_junho_EUNICERunningDay7.webp", alt: "EUNICE Running Day 2026, photo 7" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_RunningDay/2026_junho_EUNICERunningDay8.webp", alt: "EUNICE Running Day 2026, photo 8" }
+		]
     },
 
     {
@@ -129,8 +181,13 @@ var atividades = [
         data: "May 2026",
         local: "Catania",
         anfitriao: "UNICT",
-        thumbnail: "assets/2026_maio_Palio1.jpg",
-        alt: "Palio d'Ateneo 2026"
+        thumbnail: "assets/thumbnails/2026_maio_PalioDAteneo_thumb.webp",
+        alt: "EUNICE students in light blue shirts posing with university signs on a street in Catania",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_Palio/2026_maio_PalioDAteneo1.webp", alt: "Palio d'Ateneo 2026, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_Palio/2026_maio_PalioDAteneo2.webp", alt: "Palio d'Ateneo 2026, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_Palio/2026_maio_PalioDAteneo3.webp", alt: "EUNICE students in light blue shirts posing with university signs on a street in Catania, photo 3" },
+		]
     },
 
     {
@@ -142,8 +199,16 @@ var atividades = [
         data: "May 2026",
         local: "Online",
         anfitriao: "UC",
-        thumbnail: "assets/2026_maio_EUNICEOdyssey_EscapeRoom1.jpg",
-        alt: "EUNICE Odyssey: Escape Room 2026"
+        thumbnail: "assets/thumbnails/2026_maio_EUNICEOdysseyEscapeRoom_thumb.webp",
+        alt: "Students in orange vests taking part in a group challenge, with a spinning wheel on the screen",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEOdyssey/2026_maio_EUNICEOdysseyEscapeRoom1.webp", alt: "Students in orange vests taking part in a group challenge, with a spinning wheel on the screen, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEOdyssey/2026_maio_EUNICEOdysseyEscapeRoom2.webp", alt: "EUNICE Odyssey Escape Room 2026, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEOdyssey/2026_maio_EUNICEOdysseyEscapeRoom3.webp", alt: "EUNICE Odyssey Escape Room 2026, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEOdyssey/2026_maio_EUNICEOdysseyEscapeRoom4.webp", alt: "EUNICE Odyssey Escape Room 2026, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEOdyssey/2026_maio_EUNICEOdysseyEscapeRoom5.webp", alt: "EUNICE Odyssey Escape Room 2026, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_EUNICEOdyssey/2026_maio_EUNICEOdysseyEscapeRoom6.webp", alt: "EUNICE Odyssey Escape Room 2026, photo 6" }
+		]
     },
 
     {
@@ -155,8 +220,17 @@ var atividades = [
         data: "April 2026",
         local: "",
         anfitriao: "UPV and UC",
-        thumbnail: "assets/2026_abril_CelebrationOfEarthDay1.jpg",
-        alt: "Celebration of Earth Day 2026"
+        thumbnail: "assets/thumbnails/2026_abril_CelebrationOfEarthDay_thumb.webp",
+        alt: "Two young men carrying trays of tree seedlings across a field",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_CelebrationOfEarthDay/2026_abril_CelebrationOfEarthDay1.webp", alt: "Celebration of Earth Day 2026, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_CelebrationOfEarthDay/2026_abril_CelebrationOfEarthDay2.webp", alt: "Celebration of Earth Day 2026, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_CelebrationOfEarthDay/2026_abril_CelebrationOfEarthDay3.webp", alt: "Celebration of Earth Day 2026, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_CelebrationOfEarthDay/2026_abril_CelebrationOfEarthDay4.webp", alt: "Two young men carrying trays of tree seedlings across a field, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_CelebrationOfEarthDay/2026_abril_CelebrationOfEarthDay5.webp", alt: "Celebration of Earth Day 2026, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_CelebrationOfEarthDay/2026_abril_CelebrationOfEarthDay6.webp", alt: "Celebration of Earth Day 2026, photo 6" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_CelebrationOfEarthDay/2026_abril_CelebrationOfEarthDay7.webp", alt: "Celebration of Earth Day 2026, photo 7" },
+		]
     },
 
     {
@@ -168,8 +242,15 @@ var atividades = [
         data: "March 2026",
         local: "",
         anfitriao: "UMONS",
-        thumbnail: "assets/2026_março_FootballTournament1.jpg",
-        alt: "Football Tournament 2026"
+        thumbnail: "assets/thumbnails/2026_marco_FootballTournament_thumb.webp",
+        alt: "EUNICE football team in blue and white kits posing for a group photo on a grass pitch",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_FootballTournament/2026_marco_FootballTournament1.webp", alt: "Football Tournament 2026, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_FootballTournament/2026_marco_FootballTournament2.webp", alt: "Football Tournament 2026, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_FootballTournament/2026_marco_FootballTournament3.webp", alt: "Football Tournament 2026, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_FootballTournament/2026_marco_FootballTournament4.webp", alt: "Football Tournament 2026, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_FootballTournament/2026_marco_FootballTournament5.webp", alt: "Football Tournament 2026, photo 5" }
+		]
     },
 
     {
@@ -181,8 +262,21 @@ var atividades = [
         data: "March 2026",
         local: "",
         anfitriao: "All EUNICE universities",
-        thumbnail: "assets/2026_março_InternationalWomensDay_WallOfFemme1.jpg",
-        alt: "International Women's Day: Wall of Femme 2026"
+        thumbnail: "assets/thumbnails/2026_marco_InternationalWomensDayWallOfFemme_thumb.webp",
+        alt: "Wall of Femme graphic with portraits and names of ten women on a blue to pink background",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme1.webp", alt: "Volleyball Tournament 2023, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme2.webp", alt: "Volleyball Tournament 2023, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme3.webp", alt: "Volleyball Tournament 2023, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme4.webp", alt: "Volleyball Tournament 2023, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme5.webp", alt: "Volleyball Tournament 2023, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme6.webp", alt: "Volleyball Tournament 2023, photo 6" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme7.webp", alt: "Volleyball Tournament 2023, photo 7" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme8.webp", alt: "Volleyball Tournament 2023, photo 8" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme9.webp", alt: "Volleyball Tournament 2023, photo 9" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme10.webp", alt: "Volleyball Tournament 2023, photo 10" },
+            { tipo: "imagem", src: "assets/activitiesImages/2026_InternationalWomensDay/2026_marco_InternationalWomensDayWallOfFemme11.webp", alt: "Wall of Femme graphic with portraits and names of ten women on a blue to pink background, photo 11" }
+		]
     },
 
     {
@@ -194,8 +288,19 @@ var atividades = [
         data: "November 2025",
         local: "Viseu",
         anfitriao: "UPV and UoP",
-        thumbnail: "assets/2025_novembro_AllianceGames1.jpg",
-        alt: "Alliance Games 2025"
+        thumbnail: "assets/thumbnails/2025_novembro_AllianceGames_thumb.webp",
+        alt: "A Viseu basketball player holds the ball while an opponent in turquoise defends her",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames1.webp", alt: "Volleyball Tournament 2025, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames2.webp", alt: "Volleyball Tournament 2025, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames3.webp", alt: "Volleyball Tournament 2025, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames4.webp", alt: "A Viseu basketball player holds the ball while an opponent in turquoise defends her, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames5.webp", alt: "Volleyball Tournament 2025, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames6.webp", alt: "Volleyball Tournament 2025, photo 6" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames7.webp", alt: "Volleyball Tournament 2025, photo 7" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames8.webp", alt: "Volleyball Tournament 2025, photo 8" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_AllianceGames/2025_novembro_AllianceGames9.webp", alt: "Volleyball Tournament 2025, photo 9" }
+		]
     },
 
     {
@@ -207,8 +312,11 @@ var atividades = [
         data: "October 2025",
         local: "",
         anfitriao: "All EUNICE universities",
-        thumbnail: "assets/2025_outubro_DayOfLanguages1.jpg",
-        alt: "Day of Languages 2025"
+        thumbnail: "assets/thumbnails/2025_outubro_DayOfLanguages_thumb.webp",
+        alt: "Woman with glasses and long hair speaking outdoors on a sunny day, with trees behind her",
+        media: [
+            { tipo: "video", src: "assets/activitiesImages/2025_DayOfLanguages/2025_outubro_DayOfLanguages1.webm", alt: "Woman with glasses and long hair speaking outdoors on a sunny day, with trees behind her, video 1" }
+		]
     },
 
     {
@@ -220,8 +328,15 @@ var atividades = [
         data: "July 2025",
         local: "Viseu",
         anfitriao: "UPV, KAU and UoP",
-        thumbnail: "assets/2025_julho_VolunteeringCamp1.jpg",
-        alt: "Volunteering Camp 2025"
+        thumbnail: "assets/thumbnails/2025_julho_VolunteeringCamp_thumb.webp",
+        alt: "Group of volunteers posing on a mountaintop among shrubs under a clear blue sky",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2025_VolunteeringCamp/2025_julho_VolunteeringCamp1.webp", alt: "Volunteering Camp 2025, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_VolunteeringCamp/2025_julho_VolunteeringCamp2.webp", alt: "Volunteering Camp 2025, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_VolunteeringCamp/2025_julho_VolunteeringCamp3.webp", alt: "Group of volunteers posing on a mountaintop among shrubs under a clear blue sky, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_VolunteeringCamp/2025_julho_VolunteeringCamp4.webp", alt: "Volunteering Camp 2025, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_VolunteeringCamp/2025_julho_VolunteeringCamp5.webp", alt: "Volunteering Camp 2025, photo 5" }
+		]
     },
 
     {
@@ -233,8 +348,14 @@ var atividades = [
         data: "May 2025",
         local: "",
         anfitriao: "PUT",
-        thumbnail: "assets/2025_maio_EUNICEMusicConcert1.jpg",
-        alt: "EUNICE Music Concert 2025"
+        thumbnail: "assets/thumbnails/2025_maio_EUNICEMusicConcert_thumb.webp",
+        alt: "Outdoor concert with a woman singing and playing acoustic guitar beside a bass player",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEMusicConcert/2025_maio_EUNICEMusicConcert1.webp", alt: "EUNICE Music Concert 2025, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEMusicConcert/2025_maio_EUNICEMusicConcert2.webp", alt: "EUNICE Music Concert 2025, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEMusicConcert/2025_maio_EUNICEMusicConcert3.webp", alt: "Outdoor concert with a woman singing and playing acoustic guitar beside a bass player and guitar player, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEMusicConcert/2025_maio_EUNICEMusicConcert4.webp", alt: "EUNICE Music Concert 2025, photo 4" }
+		]
     },
 
     {
@@ -246,8 +367,14 @@ var atividades = [
         data: "May 2025",
         local: "Catania",
         anfitriao: "UNICT",
-        thumbnail: "assets/2025_maio_Palio1.jpg",
-        alt: "Palio d'Ateneo 2025"
+        thumbnail: "assets/thumbnails/2025_maio_PalioDAteneo_thumb.webp",
+        alt: "Students cheering and running along a city street while holding team signs",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2025_Palio/2025_maio_PalioDAteneo1.webp", alt: "Palio d'Ateneo 2025, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_Palio/2025_maio_PalioDAteneo2.webp", alt: "Palio d'Ateneo 2025, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_Palio/2025_maio_PalioDAteneo3.webp", alt: "Students cheering and running along a city street while holding team signs, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_Palio/2025_maio_PalioDAteneo4.webp", alt: "Palio d'Ateneo 2025, photo 4" }
+		]
     },
 
     {
@@ -259,8 +386,17 @@ var atividades = [
         data: "May 2025",
         local: "Online",
         anfitriao: "UC",
-        thumbnail: "assets/2025_maio_EUNICEOnRoute_EscapeRoom1.jpg",
-        alt: "EUNICE On Route: Escape Room 2025"
+        thumbnail: "assets/thumbnails/2025_maio_EUNICEOnRouteEscapeRoom_thumb.webp",
+        alt: "Large group of people posing indoors behind a European Union flag",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEOnRoute/2025_maio_EUNICEOnRouteEscapeRoom1.webp", alt: "Escape Room 2025, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEOnRoute/2025_maio_EUNICEOnRouteEscapeRoom2.webp", alt: "Large group of people posing indoors behind a European Union flag, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEOnRoute/2025_maio_EUNICEOnRouteEscapeRoom3.webp", alt: "Escape Room 2025, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEOnRoute/2025_maio_EUNICEOnRouteEscapeRoom4.webp", alt: "Escape Room 2025, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEOnRoute/2025_maio_EUNICEOnRouteEscapeRoom5.webp", alt: "Escape Room 2025, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEOnRoute/2025_maio_EUNICEOnRouteEscapeRoom6.webp", alt: "Escape Room 2025, photo 6" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EUNICEOnRoute/2025_maio_EUNICEOnRouteEscapeRoom7.webp", alt: "Escape Room 2025, photo 7" }
+		]
     },
 
     {
@@ -272,8 +408,12 @@ var atividades = [
         data: "May 2025",
         local: "Online",
         anfitriao: "PUT",
-        thumbnail: "assets/2025_maio_E-ChessTournament1.jpg",
-        alt: "E-Chess Tournament 2025"
+        thumbnail: "assets/thumbnails/2025_maio_EChessTournament_thumb.webp",
+        alt: "Close-up of a hand moving a white piece on a chessboard",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EChessTournament/2025_maio_EChessTournament1.webp", alt: "E-Chess Tournament 2025, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2025_EChessTournament/2025_maio_EChessTournament2.webp", alt: "Close-up of a hand moving a white piece on a chessboard, photo 2" }
+		]
     },
 
     {
@@ -285,8 +425,11 @@ var atividades = [
         data: "March 2025",
         local: "",
         anfitriao: "All EUNICE universities",
-        thumbnail: "assets/2025_março_WallOfFemme1.jpg",
-        alt: "Wall of Femme 2025"
+        thumbnail: "assets/thumbnails/2025_marco_WallOfFemme_thumb.webp",
+        alt: "Woman with short wavy brown hair and a black and white patterned shirt speaking to the camera",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament1.webp", alt: "Volleyball Tournament 2023, photo 1" }
+		]
     },
 
     {
@@ -298,8 +441,16 @@ var atividades = [
         data: "October 2024",
         local: "Valenciennes",
         anfitriao: "UPHF",
-        thumbnail: "assets/2024_outubro_AllianceGames1.jpg",
-        alt: "Alliance Games 2024"
+        thumbnail: "assets/thumbnails/2024_outubro_AllianceGames_thumb.webp",
+        alt: "Basketball players in yellow and black kits jump for the ball near the hoop during a match",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2024_AllianceGames/2024_outubro_AllianceGames1.webp", alt: "Basketball players in yellow and black kits jump for the ball near the hoop during a match, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2024_AllianceGames/2024_outubro_AllianceGames2.webp", alt: "Volleyball Tournament 2024, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2024_AllianceGames/2024_outubro_AllianceGames3.webp", alt: "Volleyball Tournament 2024, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2024_AllianceGames/2024_outubro_AllianceGames4.webp", alt: "Volleyball Tournament 2024, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2024_AllianceGames/2024_outubro_AllianceGames5.webp", alt: "Volleyball Tournament 2024, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2024_AllianceGames/2024_outubro_AllianceGames6.webp", alt: "Volleyball Tournament 2024, photo 6" }
+		]
     },
 
     {
@@ -311,8 +462,12 @@ var atividades = [
         data: "May 2024",
         local: "Online",
         anfitriao: "UC",
-        thumbnail: "assets/2024_maio_VirtualEscapeRoom1.jpg",
-        alt: "Virtual Escape Room 2024"
+        thumbnail: "assets/thumbnails/2024_maio_VirtualEscapeRoom_thumb.webp",
+        alt: "Disruptor Dilemma virtual escape room poster, 9 to 23 May, showing a secret agent holding a top secret file",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2024_VirtualEscapeRoom/2024_maio_VirtualEscapeRoom2.webp", alt: "Disruptor Dilemma virtual escape room poster, 9 to 23 May, showing a secret agent holding a top secret file, photo 1" },
+            { tipo: "video", src: "assets/activitiesImages/2024_VirtualEscapeRoom/2024_maio_VirtualEscapeRoom1.webm", alt: "Virtual Escape Room 2024, video 1" }
+		]
     },
 
     {
@@ -324,8 +479,13 @@ var atividades = [
         data: "November 2023",
         local: "Online",
         anfitriao: "PUT",
-        thumbnail: "assets/2023_novembro_E-ChessTournament1.jpg",
-        alt: "E-Chess Tournament 2023"
+        thumbnail: "assets/thumbnails/2023_novembro_EChessTournament_thumb.webp",
+        alt: "Close-up of a hand moving a white piece on a chessboard",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EChessTournament/2023_novembro_EChessTournament1.webp", alt: "E-Chess Tournament 2023, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EChessTournament/2023_novembro_EChessTournament2.webp", alt: "Close-up of a hand moving a white piece on a chessboard, photo 2" }
+
+        ]
     },
 
     {
@@ -337,8 +497,22 @@ var atividades = [
         data: "November 2023",
         local: "Across Europe",
         anfitriao: "All EUNICE universities",
-        thumbnail: "assets/2023_novembro_EUNICEWeek1.jpg",
-        alt: "EUNICE Week 2023"
+        thumbnail: "assets/thumbnails/2023_novembro_EUNICEWeek_thumb.webp",
+        alt: "A chef holds up a nettle leaf during a cooking demonstration, with food samples on the table in front of him",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek1.webp", alt: "EUNICE Week 2023, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek2.webp", alt: "EUNICE Week 2023, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek3.webp", alt: "EUNICE Week 2023, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek4.webp", alt: "EUNICE Week 2023, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek5.webp", alt: "EUNICE Week 2023, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek6.webp", alt: "EUNICE Week 2023, photo 6" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek7.webp", alt: "EUNICE Week 2023, photo 7" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek8.webp", alt: "EUNICE Week 2023, photo 8" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek9.webp", alt: "A chef holds up a nettle leaf during a cooking demonstration, with food samples on the table in front of him, photo 9" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek10.webp", alt: "EUNICE Week 2023, photo 10" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek11.webp", alt: "EUNICE Week 2023, photo 11" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_EUNICEWeek/2023_novembro_EUNICEWeek12.webp", alt: "EUNICE Week 2023, photo 12" }
+        ]
     },
 
     {
@@ -350,8 +524,19 @@ var atividades = [
         data: "October 2023",
         local: "Poznań",
         anfitriao: "PUT",
-        thumbnail: "assets/2023_outubro_AllianceGames1.jpg",
-        alt: "Alliance Games: Volleyball Tournament 2023"
+        thumbnail: "assets/thumbnails/2023_outubro_AllianceGamesVolleyballTournament_thumb.webp",
+        alt: "Smiling students wearing medals celebrate together at the EUNICE Alliance Games 2023",
+        media: [
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament1.webp", alt: "Smiling students wearing medals celebrate together at the EUNICE Alliance Games 2023, photo 1" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament2.webp", alt: "Volleyball Tournament 2023, photo 2" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament3.webp", alt: "Volleyball Tournament 2023, photo 3" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament4.webp", alt: "Volleyball Tournament 2023, photo 4" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament5.webp", alt: "Volleyball Tournament 2023, photo 5" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament6.webp", alt: "Volleyball Tournament 2023, photo 6" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament7.webp", alt: "Volleyball Tournament 2023, photo 7" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament8.webp", alt: "Volleyball Tournament 2023, photo 8" },
+            { tipo: "imagem", src: "assets/activitiesImages/2023_AllianceGames/2023_outubro_AllianceGamesVolleyballTournament9.webp", alt: "Volleyball Tournament 2023, photo 9" }
+        ]
     }
 ];
 
@@ -568,6 +753,17 @@ function mostrarDetalhe() {
             src = outra.thumbnail; alt = outra.alt; legenda = (g === 0) ? "Main Event" : "";
         }
         galeria += '<figure><img src="' + src + '" alt="' + alt + '">' + (legenda ? '<figcaption>' + legenda + '</figcaption>' : '') + '</figure>';
+    }
+    if (a.media) {
+        galeria = "";
+        for (var m = 0; m < a.media.length; m++) {
+            var item = a.media[m];
+            if (item.tipo === "video") {
+                galeria += '<figure><video src="' + item.src + '" aria-label="' + item.alt + '" controls></video></figure>';
+            } else {
+                galeria += '<figure><img src="' + item.src + '" alt="' + item.alt + '" loading="lazy"></figure>';
+            }
+        }
     }
     document.getElementById("galeria").innerHTML = galeria;
 
